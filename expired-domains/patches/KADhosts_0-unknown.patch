@@ -1,5 +1,5 @@
 diff --git a/sections/hostsplus.txt b/sections/hostsplus.txt
-index 0fbb70a14..51ef2216a 100644
+index 0fbb70a14..0ca76964d 100644
 --- a/sections/hostsplus.txt
 +++ b/sections/hostsplus.txt
 @@ -4,15 +4,12 @@
@@ -48,7 +48,15 @@ index 0fbb70a14..51ef2216a 100644
  ||gw.firesub.pl^
  ||hp.myway.com^
  ||info-polska.24.eu^
-@@ -117,11 +109,8 @@
+@@ -95,7 +87,6 @@
+ ||informje8.is-best.net^
+ ||informje9.is-great.net^
+ ||install.protected.net^
+-||it-bluestone.adult-shops.com^
+ ||join.trade.com^
+ ||karty-biedronkowe.24.eu^
+ ||kasia-czat.24.eu^
+@@ -117,11 +108,8 @@
  ||lp761.streamseek.net^
  ||lp832.streamseek.net^
  ||lp845.filmo.agency^
@@ -60,7 +68,7 @@ index 0fbb70a14..51ef2216a 100644
  ||miasto-wiadomosci-24h.x9.eu^
  ||microcam.ushoppyworld.com^
  ||minutainfo.numpet.com^
-@@ -137,7 +126,6 @@
+@@ -137,7 +125,6 @@
  ||offer.shirem.com^
  ||paiementhome-pl-5b4f060c.rpm-technik.at^
  ||pakiety-lte-5gb.blogspot.com^
@@ -68,7 +76,7 @@ index 0fbb70a14..51ef2216a 100644
  ||ping.ublock.org^
  ||pl1.colladioxprosale.com^
  ||pl1.landnob.com^
-@@ -265,18 +253,14 @@
+@@ -265,18 +252,14 @@
  ||pl46.landofm.com^
  ||pl46.landovn.com^
  ||pl47.landofm.com^
@@ -87,14 +95,6 @@ index 0fbb70a14..51ef2216a 100644
  ||quality-products1.blogspot.com^
  ||roksa.sx^
  ||sala-samobojcow-hejter-pobierz.eeu.pl^
-@@ -286,7 +270,6 @@
- ||sds.superdeltas.com^
- ||serve.flipplayer.com^
- ||serwisinformacyjny.x9.eu^
--||sfakty.hukfi.com^
- ||sklep.mariuszmroz.pl^
- ||somi.tiktokclaim.eu^
- ||special-news.myfreesites.net^
 @@ -314,13 +297,11 @@
  ||wydarzenia-naszemiasto24.x9.eu^
  ||wydarzenia-naszemiasto-24.x9.eu^
