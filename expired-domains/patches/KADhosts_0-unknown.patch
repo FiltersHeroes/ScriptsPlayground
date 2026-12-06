@@ -1,13 +1,18 @@
 diff --git a/sections/hostsplus.txt b/sections/hostsplus.txt
-index 0fbb70a14..0ca76964d 100644
+index 96e0810cd..a141394e0 100644
 --- a/sections/hostsplus.txt
 +++ b/sections/hostsplus.txt
-@@ -4,15 +4,12 @@
+@@ -2,45 +2,33 @@
+ ||activestin-pl.great-beauty.org^
+ ||adpro.futurenet.club^
  ||aoc.teleaudio.pl^
- ||api.myeforsa.pl^
+-||api.myeforsa.pl^
  ||app2.mackeeperaffiliates.com^
 -||apteline-pl.sbs^
+ ||apteline.bemarket.shop^
 -||apteline.deal-pl.shop^
+ ||apteline.ecipo.life^
+-||apteline.shop^
  ||biedronka-zamyka-sklepy.24.eu^
  ||biedronkowe-karty.24.eu^
  ||bigbangads.go2cloud.org^
@@ -18,7 +23,10 @@ index 0fbb70a14..0ca76964d 100644
  ||buzz.mobiapp-games.com^
  ||caiiddb.getpixlss.com^
  ||caiiddb.hubstatts.com^
-@@ -23,21 +20,17 @@
+ ||ce.wielkanagroda.com^
+ ||ce.wielkaniespodzianka.pl^
+ ||ce.winfreetoday.com^
+-||chomikuj-new-t1.opx.pl^
  ||czas-na-fb.blogspot.com^
  ||daily.boonovel.com^
  ||darmowe-bony.24.eu^
@@ -26,9 +34,9 @@ index 0fbb70a14..0ca76964d 100644
 -||day.bringmelove.icu^
  ||dcfeed.datedeskads.com^
  ||dchedhc.getpixlss.com^
- ||dchedhc.hubstatts.com^
+-||dchedhc.hubstatts.com^
  ||dcjddha.getpixlss.com^
- ||dcjddha.hubstatts.com^
+-||dcjddha.hubstatts.com^
  ||dctrk.datedeskads.com^
 -||dotpay.pocztapolska24.pl^
  ||dziennik-info.x9.eu^
@@ -40,7 +48,7 @@ index 0fbb70a14..0ca76964d 100644
  ||express.jnews5.com^
  ||f.drops.fortunella-new.com^
  ||facebokznajomi.blogspot.com^
-@@ -80,7 +73,6 @@
+@@ -83,7 +71,6 @@
  ||freeiqtest.blogspot.com^
  ||gazeta-polska.24.eu^
  ||glikotril.fair-2sale.com^
@@ -48,7 +56,7 @@ index 0fbb70a14..0ca76964d 100644
  ||gw.firesub.pl^
  ||hp.myway.com^
  ||info-polska.24.eu^
-@@ -95,7 +87,6 @@
+@@ -98,7 +85,6 @@
  ||informje8.is-best.net^
  ||informje9.is-great.net^
  ||install.protected.net^
@@ -56,10 +64,11 @@ index 0fbb70a14..0ca76964d 100644
  ||join.trade.com^
  ||karty-biedronkowe.24.eu^
  ||kasia-czat.24.eu^
-@@ -117,11 +108,8 @@
+@@ -119,12 +105,8 @@
+ ||lp699.streamseek.net^
  ||lp761.streamseek.net^
  ||lp832.streamseek.net^
- ||lp845.filmo.agency^
+-||lp845.filmo.agency^
 -||lp.trade360.com^
  ||lrtljmae.profitobody.com^
  ||lskzwapf.hiragazza.com^
@@ -68,15 +77,56 @@ index 0fbb70a14..0ca76964d 100644
  ||miasto-wiadomosci-24h.x9.eu^
  ||microcam.ushoppyworld.com^
  ||minutainfo.numpet.com^
-@@ -137,7 +125,6 @@
+@@ -140,48 +122,39 @@
  ||offer.shirem.com^
  ||paiementhome-pl-5b4f060c.rpm-technik.at^
  ||pakiety-lte-5gb.blogspot.com^
 -||parcel.duejun4sfy51ggf.nildenaksoy.com^
  ||ping.ublock.org^
  ||pl1.colladioxprosale.com^
- ||pl1.landnob.com^
-@@ -265,18 +252,14 @@
+-||pl1.landnob.com^
+ ||pl1.landofm.com^
+ ||pl1.landovn.com^
+ ||pl1.landtrov.com^
+ ||pl1.landurt.com^
+ ||pl2.colladioxprosale.com^
+-||pl2.landnob.com^
+ ||pl2.landofm.com^
+ ||pl2.landovn.com^
+ ||pl2.landtrov.com^
+ ||pl2.landunv.com^
+ ||pl2.landurt.com^
+ ||pl3.colladioxprosale.com^
+-||pl3.landnob.com^
+ ||pl3.landofm.com^
+ ||pl3.landovn.com^
+ ||pl3.landtrov.com^
+ ||pl3.landurt.com^
+-||pl4.landnob.com^
+ ||pl4.landofm.com^
+ ||pl4.landovn.com^
+ ||pl4.landtrov.com^
+ ||pl4.landurt.com^
+-||pl5.landnob.com^
+ ||pl5.landofm.com^
+ ||pl5.landovn.com^
+ ||pl5.landtrov.com^
+ ||pl5.landurt.com^
+-||pl6.landnob.com^
+ ||pl6.landofm.com^
+ ||pl6.landovn.com^
+ ||pl6.landtrov.com^
+ ||pl6.landurt.com^
+-||pl7.landnob.com^
+ ||pl7.landofm.com^
+ ||pl7.landovn.com^
+ ||pl7.landtrov.com^
+ ||pl7.landurt.com^
+-||pl8.landnob.com^
+ ||pl8.landofm.com^
+ ||pl8.landovn.com^
+ ||pl8.landurt.com^
+@@ -268,18 +241,14 @@
  ||pl46.landofm.com^
  ||pl46.landovn.com^
  ||pl47.landofm.com^
@@ -95,7 +145,7 @@ index 0fbb70a14..0ca76964d 100644
  ||quality-products1.blogspot.com^
  ||roksa.sx^
  ||sala-samobojcow-hejter-pobierz.eeu.pl^
-@@ -314,13 +297,11 @@
+@@ -317,13 +286,11 @@
  ||wydarzenia-naszemiasto24.x9.eu^
  ||wydarzenia-naszemiasto-24.x9.eu^
  ||wydarzenia-naszemiasto.x9.eu^

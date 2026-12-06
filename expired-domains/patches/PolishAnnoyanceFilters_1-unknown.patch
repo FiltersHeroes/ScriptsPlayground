@@ -1,8 +1,8 @@
 diff --git a/PPB/inne.txt b/PPB/inne.txt
-index ea3542817..ab7a5981d 100644
+index 5eb667738..320c84d43 100644
 --- a/PPB/inne.txt
 +++ b/PPB/inne.txt
-@@ -872,7 +872,7 @@ pswbp.pl###accessibility-links
+@@ -877,7 +877,7 @@ pswbp.pl###accessibility-links
  psy-pies.com,swiatkwiatow.pl###wyskakujaca
  ptakoutlet.pl###kp, .pasek-right
  pultusk24.pl##form[action^="https://poll.pollcode.com/"]
@@ -11,11 +11,24 @@ index ea3542817..ab7a5981d 100644
  pushsec.pl##div#_rzf_root
  pyszne.pl##div[data-qa="app-banner"]
  pytamy.pl##.fixFooter
+diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
+index fc6cff970..2e68ebc1a 100644
+--- a/PPB/newslettery_nie_popupy.txt
++++ b/PPB/newslettery_nie_popupy.txt
+@@ -168,7 +168,7 @@ azjanatalerzu.pl##.footer_links_label:has(+ #menu_newsletter_footer)
+ azzun.pl##.site-footer__ezine-hld
+ b2b.mdmnt.com,politykazdrowotna.com###newsletter-section
+ babyboom.pl##.zapisz-newsletter
+-babysensepolska.pl,esklep.agro-siec.pl,sklep-rolnicze.eu,sklep.sigma-max.pl,wierzynek.pl##.newsletter2-wrapper
++babysensepolska.pl,esklep.agro-siec.pl,sklep-rolnicze.eu,wierzynek.pl##.newsletter2-wrapper
+ badaj.to##.menu-item > a[href*="/newsletter"]
+ bakeshop.pl,softmm.com.pl###box__newsletter__growcommerce
+ balance.pl##.footer-block-newsletter
 diff --git a/PPB/popupy.txt b/PPB/popupy.txt
-index 8e0ab9014..89c3fa4d3 100644
+index 3ae6c6a6a..3c1b4f502 100644
 --- a/PPB/popupy.txt
 +++ b/PPB/popupy.txt
-@@ -719,7 +719,6 @@ refurbed.pl##.fixed[x-data*="NewsletterPopup"]
+@@ -723,7 +723,6 @@ refurbed.pl##.fixed[x-data*="NewsletterPopup"]
  republikasmaku.net##.ets_pr_display_popup
  residenza.cz##.modal--newsletter
  retailnet.pl,rp.pl##tqwidget
@@ -36,10 +49,10 @@ index 7ecffaca3..758ff83e3 100644
  ||autodoc.pl/ajax/popup/on_leave
  ||brilum24.pl/skins/user/rwd_shoper_1/js/remodal.min.js
 diff --git a/PPB/uBO_AG/inne_suplement.txt b/PPB/uBO_AG/inne_suplement.txt
-index 738abafee..90b9bc475 100644
+index 9f39837c3..b7692cb17 100644
 --- a/PPB/uBO_AG/inne_suplement.txt
 +++ b/PPB/uBO_AG/inne_suplement.txt
-@@ -7,8 +7,8 @@
+@@ -5,8 +5,8 @@
  ~1login.wp.pl,~poczta.wp.pl,wp.pl,~www.wp.pl##div > div > span ~ a[href*="wlacz-tryb-ciemny-"]:upward(2)
  ~1login.wp.pl,~poczta.wp.pl,wp.pl,~www.wp.pl##div > div > span ~ a[href="undefined"]:has-text(Jak to działa?):upward(2)
  4mats.pl##html, body:style(overflow-y: auto !important)
@@ -51,7 +64,7 @@ index 738abafee..90b9bc475 100644
  airalo.com##body > .smartbanner
  al.to,x-kom.pl##+js(set-local-storage-item, hide-mobile-app-alert, true)
 diff --git a/PPB/uBO_AG/popupy_suplement.txt b/PPB/uBO_AG/popupy_suplement.txt
-index 014c1763b..e2fb84bf9 100644
+index cde177b0f..d726683aa 100644
 --- a/PPB/uBO_AG/popupy_suplement.txt
 +++ b/PPB/uBO_AG/popupy_suplement.txt
 @@ -143,8 +143,6 @@ produktyzyskajzdrowie.pl##:root.pum-open.pum-open-overlay, :root.pum-open.pum-op
@@ -64,7 +77,7 @@ index 014c1763b..e2fb84bf9 100644
  shopcademy.pl##.kadence-conversion, .kadence-conversion-overlay
  sleepandglow.pl##+js(set-constant, mailing-hide, true)
 diff --git a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-index 9d7db4594..6fa698f09 100644
+index 67448a3e9..1fa9d0f68 100644
 --- a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
 +++ b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
 @@ -45,7 +45,7 @@ amperlux.pl##.ggu-widget-launcher
@@ -99,7 +112,7 @@ index 9d7db4594..6fa698f09 100644
  clineo.pl###contact_widget
  cmolmed.pl###patient-assistant-widget
  cmp.med.pl##.cmp-fab-launcher
-@@ -347,7 +346,6 @@ karmi.pl##.scrolled.homecontact
+@@ -346,7 +345,6 @@ karmi.pl##.scrolled.homecontact
  kawaly.tja.pl,tapeciarnia.pl###div_okienko_shoutbox_schowane
  ketowpraktyce.pl###chatbox
  kind.com##.AP_mod--button-symbol
@@ -107,7 +120,16 @@ index 9d7db4594..6fa698f09 100644
  klonowypark.pl###belka_phone2, #belka_mail2, #belka_map2, #belka_form2
  kluczesoft.pl###ks-chat-rootk
  knall.com.pl##.socialTabs-tab--contact.socialTabs-tab
-@@ -512,7 +510,7 @@ polmed.pl###app-chat-easymed
+@@ -413,7 +411,7 @@ meblosfera.pl##.wp-side-menu-item:first-of-type
+ meczelive.tv,meczlive.pl###task
+ mediaexpert.pl,ucando.pl##.call-us, #expert-help-bubble
+ medonet.pl##.medonet__healthcare_content_animation
+-mega.lukow.pl,sklep.sigma-max.pl##.assistant-widget-drawer-content, .assistant-widget-container
++mega.lukow.pl##.assistant-widget-drawer-content, .assistant-widget-container
+ mera.eu##.footer__subbox--sm.footer__subbox:last-child
+ metalmarket.eu###czat_main_content
+ mgsm.pl###dify-simple-button, #dify-chatbot-bubble-button, #dify-chatbot-bubble-window
+@@ -511,7 +509,7 @@ polmed.pl###app-chat-easymed
  polnord.pl###contactForm
  poloniawroclaw.pl##body > iframe:first-of-type
  polsatbox.pl##.chat_display
@@ -116,7 +138,7 @@ index 9d7db4594..6fa698f09 100644
  pomoc.bluemedia.pl##.icon_czat.ribbon
  poradnikprzedsiebiorcy.pl##.visible.text-right.widget-guide-online
  porowneo.pl##.agent-avaiable
-@@ -533,7 +531,6 @@ proline.pl##div[id][style*="cursor"][title^="Przycisk "] > div[style*="fixed"]
+@@ -532,7 +530,6 @@ proline.pl##div[id][style*="cursor"][title^="Przycisk "] > div[style*="fixed"]
  promopixel.pl###fitcher-container
  przestronnie.pl##a[id*="back"][href^="tel:"]
  psprices.com###chatra
@@ -124,7 +146,7 @@ index 9d7db4594..6fa698f09 100644
  pytamy.pl##.tabZB
  pzu.pl###baner-doradcy, #metka-przycisk
  r.pl##.divCallback
-@@ -568,7 +565,6 @@ salesmanago.pl###sm-bot
+@@ -567,7 +564,6 @@ salesmanago.pl###sm-bot
  salomon.com##.chatbot-box
  salon2kolka.pl##.msl-envelope-o
  salon-kosiarek.pl##.tm-sticker

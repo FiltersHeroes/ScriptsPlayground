@@ -1,12 +1,21 @@
 diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
-index 8a54701d2..fc6cff970 100644
+index 2e68ebc1a..2dc73651c 100644
 --- a/PPB/newslettery_nie_popupy.txt
 +++ b/PPB/newslettery_nie_popupy.txt
-@@ -1164,7 +1164,6 @@ opoltrans.com.pl##.right-footer-wrapper
- opornografii.pl##.article__newsletter
- optiva.pl##div.m_xs_bottom_30.m_bottom_50.col-sm-3.col-md-3.col-lg-3:nth-of-type(4)
- oracle.com##.cw21signup
--organizatorzyimprez.pl###left > h2:nth-of-type(6), #left > h2:nth-of-type(6) ~ form
- orlen.pl##div[id$="pnlNewsletter"]
- orlenoil.pl###WebPartWPQ3
- orsay.pl##.md\:min-w-\[500px\].md\:w-\[616px\].md\:px-16.md\:py-12.px-6.py-8
+@@ -142,7 +142,7 @@ atlantic.pl,ksiegarniamorska.pl###blockEmailSubscription_displayHome
+ atlastours.pl##div[style*="newsletter.png"]
+ atrakcjenaimprezy.pl,kom-ster.pl,mebline.co.uk,mebline.nl,mebline.pl##.moduletable_newsletter
+ atrexpress.com.pl##.nlsection
+-atrium-biala.pl,atrium-ch.pl,atrium-copernicus.pl,atrium-felicity.pl,atrium-gama.pl,atrium-kasztanowa.pl,atrium-koszalin.pl,atrium-molo.pl,atrium-mosty.pl,atrium-plejada.pl,atrium-reduta.pl,atrium-targowek.pl,promenada.com##section.pop-up > button.btn-pop-up[data-toggle="modal"]
++atrium-biala.pl,atrium-copernicus.pl,atrium-felicity.pl,atrium-gama.pl,atrium-kasztanowa.pl,atrium-koszalin.pl,atrium-molo.pl,atrium-mosty.pl,atrium-plejada.pl,atrium-reduta.pl,atrium-targowek.pl,promenada.com##section.pop-up > button.btn-pop-up[data-toggle="modal"]
+ atriumsystem.eu##.box-newsletter.box
+ attipas.pl##div.col-sm-6.col-md-3:nth-of-type(4) > .widget
+ auchan.pl##a[href="/newsletter/ref/box"]
+@@ -1063,7 +1063,6 @@ myloview.pl###submitMe
+ mymeest.pl###newsletterSection
+ myphone.pl##div.stayInContact__item:nth-of-type(3)
+ mytujemy.pl##.footer__group:has(> .footer__text > p > .newsletter-link)
+-nadrapaku.pl###HTML3
+ naekranie.pl##a[href^="https://www.microsoft.com/emwa/signup_2/pl-pl"]
+ namyslow.pl##.footerBoxNewsletter
+ naoko-store.pl##.newsletter__.footer-block__newsletter

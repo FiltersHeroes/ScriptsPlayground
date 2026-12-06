@@ -1,8 +1,17 @@
 diff --git a/PPB/inne.txt b/PPB/inne.txt
-index ab7a5981d..220b31606 100644
+index 320c84d43..3a08a51e6 100644
 --- a/PPB/inne.txt
 +++ b/PPB/inne.txt
-@@ -197,7 +197,6 @@ castrol.com##footer > div > div.nv-parsys-component.nv-container
+@@ -45,7 +45,7 @@ agroperfekt.pl##.js-marquee-wrapper
+ ahe.lodz.pl###wysuwane7, #wysuwane2
+ airly.eu##.air-quality, .header__links
+ akademiaap.com###sidebar
+-akson.pl,di-polska.pl###medical-comp-info-bar
++akson.pl###medical-comp-info-bar
+ aktualnyodpis.pl###carq-iframe
+ alablaboratoria.pl###small-pop-up
+ alawar.pl##.b-skin__push #actionBannerContainer.b-action-banner__container
+@@ -198,7 +198,6 @@ castrol.com##footer > div > div.nv-parsys-component.nv-container
  catawiki.pl##body > .be-cornerlabel
  cdaction.pl,pcformat.pl,pomponik.pl,smaker.pl##body > .topbar
  cefarm24.pl,dlapacjenta.pl###drawer
@@ -10,7 +19,16 @@ index ab7a5981d..220b31606 100644
  cenyrolnicze.pl##.bd-margins.bd-headerarea-1, .jf_mm_trigger, .zgloszeniaPanel
  certyficate.it,github.com,github.io##a[href*="paypal.me/pools/c/87zNJ8OJ3I"], a[href*="paypal.com/pools/c/87zNJ8OJ3I"]
  chojnow.pl###login-box
-@@ -378,7 +377,6 @@ fortnitepolska.pl,gwint24.pl###single-sticky
+@@ -216,7 +215,7 @@ codojedzenia.pl,teraz-wilanow.pl,zlotaproporcja.pl##.slide-dock
+ comarch.pl##.widget-detach-right-bar-container
+ context.reverso.net###register-popup-bottom
+ coolmama.pl,devangari-art.pl,sareto.pl,sklep.valentini.pl###reviewsWidgetButton
+-covircontrol.pl,likefb.pl###message-purchased
++likefb.pl###message-purchased
+ cowsierscipiszczy.pl##.CampaignType--floating
+ creativecommons.org###deed-donate-slide
+ creativehobby.pl###ch-strip
+@@ -379,7 +378,6 @@ fortnitepolska.pl,gwint24.pl###single-sticky
  forum-bron.pl,trumpeters.pl###tt_mobile_banner
  forum.android.com.pl##.ipsMessage_information.ipsMessage.cAnnouncementPageTop
  forum.duolingo.com##.GB_SB
@@ -18,7 +36,23 @@ index ab7a5981d..220b31606 100644
  forum.muratordom.pl###left_circus > .dostepne_mobile
  forum.optymalizacja.com##.cTopicPostArea:has(.cGuestTeaser)
  forum.swiateczne.info##.av-preloader-box
-@@ -541,7 +539,6 @@ kolorowymotylek.pl##.widgets_fcenter_left
+@@ -449,7 +447,6 @@ historykon.pl##.erpProContainer
+ hitobuwie.pl##.fixedBaners__container
+ home-net.pl###utils
+ home.biedronka.pl##.count-down-banner
+-homeolek.pl###basketslider, #fastbasketslider
+ hostgrafia.pl##.side-tab-widget > a[href="jak-dzialamy.html"]
+ hoteladler.com##.bookingfixedtop.book-online-button
+ hotelbonifacio.pl##.corner-pop-up
+@@ -465,7 +462,6 @@ hub.pl,interia.pl,~poczta.interia.pl,pomponik.pl,terazgotuje.pl,top.pl##.topbar,
+ hubkolektyw.pl##.panel-boczny
+ hurtowniarolnicza.pl##.recruitment
+ i-apteka.pl,rolmarket.pl###menu_hotspot_zone3
+-i-ekosystem.pl###wptime-plugin-preloader
+ ican.pl###drawer_bar
+ iglazura24.pl##.sold-item-popup
+ iiyama-sklep.pl###foot-lastbought-button
+@@ -543,7 +539,6 @@ kolorowymotylek.pl##.widgets_fcenter_left
  kolorowypokoik.pl##.sm-ceneo
  komorkomat.pl##.compare_widget_box, .single-post-inner .animated[href="https://komorkomat.pl/porownywarka/"]
  komorkomat.pl#?#.post-content h3:has-text(> >>)
@@ -26,7 +60,7 @@ index ab7a5981d..220b31606 100644
  komputronik.pl,kresy.pl,spaceads.pl,spirulina.pl##.avia-post-nav
  konto.onet.pl###navright
  kornik.com.pl###katalog-drzwi
-@@ -597,8 +594,6 @@ linkedin.com##.cta-modal:has(a[href^="ms-windows-store://"])
+@@ -599,8 +594,6 @@ linkedin.com##.cta-modal:has(a[href^="ms-windows-store://"])
  linuxporady.pl,pskrk.com##.crestaPostsBox
  literackifestiwal.zakopane.eu###g-page-preloader
  lodzkie.pl##.jj_sl_custom2
@@ -35,7 +69,7 @@ index ab7a5981d..220b31606 100644
  losgustos.pl###smi-kulikow li:has(a[href*="/maps/"])
  lvbet.pl##splash-loader
  m.leroymerlin.pl##.smart-app-banner
-@@ -718,7 +713,6 @@ naszemiasto.pl###magazyn-boks
+@@ -721,7 +714,6 @@ naszemiasto.pl###magazyn-boks
  nasztomaszow.pl##.sidebar > .widget:has(.poll_list)
  national-geographic.pl##.affix-bottom.row.prev-next-item
  naukajazdy-kowalik.pl##.side-tab-widget > a[href="kierowcy.html"]
@@ -43,7 +77,7 @@ index ab7a5981d..220b31606 100644
  nbportal.pl###show-tools
  nekla.eu###pogodynka_widget_wide
  neonet.pl##[class]:is([class*="adserverBannersScss-slider-"], [class*="adserverWallpaperNewScss-track-"], [class*="adserverCategoryTopContainerCss-slider_main-"])
-@@ -877,7 +871,6 @@ pushsec.pl##div#_rzf_root
+@@ -882,7 +874,6 @@ pushsec.pl##div#_rzf_root
  pyszne.pl##div[data-qa="app-banner"]
  pytamy.pl##.fixFooter
  pytanienasniadanie.tvp.pl##.stream-button
@@ -51,7 +85,7 @@ index ab7a5981d..220b31606 100644
  radiobonton.pl##.hidden-xs.offbox-position-right.radio-play.offbox-radio
  radiopogoda.pl##.gra-pobierz_aplikacje
  radiosochaczew.pl##.ready.is-fixed
-@@ -943,7 +936,6 @@ sklep-wedkarski.info###ClPanelImg
+@@ -949,7 +940,6 @@ sklep-wedkarski.info###ClPanelImg
  sklep.aladyn.pl,sklep.mariall.pl###trzecia
  sklep.bioceriq.pl##.mfn-fake-sale-noti
  sklep.farmona.pl##.tabs > section.product_link_nav
@@ -59,7 +93,7 @@ index ab7a5981d..220b31606 100644
  sklep.odziez-robocza.com###druga_ikona
  sklep.pakrol.pl##.suggest-slider
  sklep.veterynaria.pl###sideTab
-@@ -1012,7 +1004,6 @@ swiatkwiatow.pl###cards-next-link, #cards-prev-link
+@@ -1020,7 +1010,6 @@ swiatkwiatow.pl###cards-next-link, #cards-prev-link
  swiezoizdrowo.pl###sales-booster-popup
  sympatia.onet.pl###iconsBar
  syngenta.pl##.pane-menu-menu-sticky-menu
@@ -67,7 +101,7 @@ index ab7a5981d..220b31606 100644
  szkolajazdykoronamm.pl##.spjwidget-double a[href$="/szkola-jazdy-korona-mm,20821.htm?widget=register"]
  szkolnastrona.pl##.btn-fav
  sznyt.pl##.recommended-articles
-@@ -1067,7 +1058,6 @@ twitch.tv#?##twilight-sticky-footer-root:has-text(Zarejestruj się)
+@@ -1077,7 +1066,6 @@ twitch.tv#?##twilight-sticky-footer-root:has-text(Zarejestruj się)
  twojcel.to##body:not(.klaviyo-prevent-body-scrolling) > div:not([class], [id]):has(> .needsclick[class*="kl-private"])
  tymbark.com,winiary.pl###kwit_brandwidget_btn
  tysol.pl##.fiszka

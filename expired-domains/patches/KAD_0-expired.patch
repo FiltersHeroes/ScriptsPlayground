@@ -1,383 +1,543 @@
 diff --git a/exclusions/CERT_expired.txt b/exclusions/CERT_expired.txt
-index 43190057f..6dae4f0f6 100644
+index fcbc38396..3a22b86ab 100644
 --- a/exclusions/CERT_expired.txt
 +++ b/exclusions/CERT_expired.txt
-@@ -25,10 +25,11 @@
- 73618.pl
- 7384628.pl
- 7392031.pl
-+761955.pl
-+761956.pl
- 77418.pl
- 789013.pl
- 8643275.pl
--8695og.top
- 8icmimarlik.com
- 9041.pl
- 921390h.pl
-@@ -44,7 +45,6 @@ adslaboneligi.com
- agroracibozambezia.com
- ahamani.pl
- aidecorhome.com
--aislingsoflife.info
- aivrn.com
+@@ -48,6 +48,7 @@ aivrn.com
  akujet.shop
  albedofruits.com
-@@ -109,7 +109,6 @@ bienmaxton.com
- binthus.com
+ alewir.pl
++allegroplatnosci.pl
+ alsguvenlik.info
+ alufelgi2452341.pl
+ alufelgi343252.pl
+@@ -57,7 +58,6 @@ amriestates.pl
+ anadolutipbirligi.net
+ anadolutipbirligi.org
+ analyseit.pl
+-animeou.com
+ ansg.edu.pl
+ antorial.store
+ apart-bizuteria-online.pl
+@@ -78,6 +78,7 @@ apart-zamowienia.pl
+ apart-zamowienie.pl
+ apcos.pl
+ aplli.pl
++app-pracuj.pl
+ aptekageminil.pl
+ arcadeelite.com
+ archiwummody.pl
+@@ -105,7 +106,6 @@ bestpor.com
+ betape.online
+ bg-spa.com
+ bienmaxton.com
+-binthus.com
  bioterya.com
  birkenstock-pl.pl
--bizstart.net
  blackless.click
- bluepage-id8386.online
- bluewavenexor-solution.com
-@@ -118,6 +117,7 @@ bouclierapextrail-app.com
- bpo2-grupp.pl
- bramleyfundex-system.com
- brushart.pl
-+brzaskkapitelis.pl
- btc-iplexapp.com
- buildart.pl
- burberry-polska.pl
-@@ -137,7 +137,6 @@ ceravepl.pl
+@@ -132,13 +132,14 @@ capsa-eng.cam
+ caravanbuyeruk.com
+ cavylo.com
+ cedarobitflowsystem.com
++cennostow.pl
++cenowizna.pl
+ cepik-gov.pl
+ ceravepl.pl
  cesdasel.com
  chainimitrex600-soft.com
  changjiangmadison.com
--charliebrowninsurance.com
  chattanoogafreight.com
- childrensbookshop.info
+-childrensbookshop.info
  chinawsk.com
-@@ -176,11 +175,9 @@ dialson.pl
+ choreart.pl
+ cinemadisplus.pl
+@@ -159,7 +160,6 @@ cukurovahaberajansi.net
+ czytajmi.pl
+ dancemuse.pl
+ dane-login-pl.mobile
+-danielleisk.info
+ davkanysa.pl
+ daykeo.com
+ dbjourney.pl
+@@ -170,11 +170,11 @@ deep-edge.cc
+ demostapro-app.com
+ designhomeai.com
+ designteams.pl
+-desigual-outlet.pl
+ dfyne-polska.com.pl
+ dialson.pl
  dianqiba.com
  dideist.pl
++digimarkt.pl
  dijitalbaykus.com
--displus4k.pl
  divexplorers.pl
  divisaxalmet-soft.com
- dobrzewypoczywam.pl
--dogubeygrup.com
+@@ -182,10 +182,10 @@ dobrzewypoczywam.pl
  domelvoria.shop
  dominionpeak.co.uk
  dongpeixun.com
-@@ -255,7 +252,6 @@ grawerland.pl
- groave.provenceaixperts.info
- gsrp.pl
- gulzeonline.com
--gym-beam.pl
- h8848787.pl
- hackers-edge.com
- haliciogluhome.com
-@@ -274,6 +270,7 @@ hgvmate.com
++dorobkizna.pl
+ doz.urbancity-pl.sbs
+ drawart.pl
+ drewnosprzedawcaa.pl
+-drewopal.pl
+ drmartens-polska.pl
+ drogerienaturas.pl
+ dronelayikama.com
+@@ -201,6 +201,7 @@ ebwff-conf.com
+ edge-wealth.cc
+ edge-wealth.org
+ efterlysning.info
++eksperciopon.pl
+ elektromars.pl
+ ellystegge.info
+ elyra-vionex.org
+@@ -234,14 +235,17 @@ fior-thuath.scot
+ fireage.pl
+ fitbertoys.com
+ fkturybiuro82.pl
++flashandstyles.com
+ flirtstrefa.pl
+ fopscc.app
+ fopscc.org
+ forestyle.pl
++forteca-gier.pl
+ forthentonaagro.com.br
+ frentixalsoft.com
+ frictionlesssales.com
+ fsrfsr.com
++ftowydochod.pl
+ funcky.info
+ gabinetlexis.pl
+ gakeps.com
+@@ -268,7 +272,6 @@ heritorsmail.com
+ herkesimden.com
+ herod.com.pl
+ heybag.pl
+-hfaprime.info
+ hgvmate.com
  hicdfjvgnue.info
  hidayetcamii.com
- hirexpo.com
-+holidayinnjaipur.com
- homesafe.co.bw
- homezf.com
- hsbaonut.com
-@@ -289,6 +286,7 @@ iabizapp-system.com
- icegolo24.pl
- icewave24.pl
- icezator24.pl
-+id-rnfgj8ght6.rest
- ikitekajans.com
- immediateploud-tech.com
- immediatewolc-tech.com
-@@ -316,7 +314,6 @@ jinsia.com
- jinyinghua.com
- jogos-para-android.com
- joinly.pl
--jtservicesinc.com
- jysk-se.online
- k333sa.com
- kanbosk.info
-@@ -365,7 +362,6 @@ laughcorner.com
- leadingstarbd.com
- lesdermes.com
- level33.tv
--levis-polska.pl
- lewitujacelozko.pl
- lomarvixpro-system.com
- lovarionix-liquiditysoftware.com
-@@ -382,7 +378,6 @@ mammut-polska.pl
+@@ -301,12 +304,14 @@ inf29dspl.pl
+ info093872.pl
+ infofactury.pl
+ infords729a.pl
++inpost-paczke.pl
+ integrativemedicinelajolla.com
+ interfinex-solution.com
+ intergral.pl
+ inveranix-platform.com
+ inwestiax.pl
+ inzpack.com
++irydium-sklep.pl
+ isabelsmarant.pl
+ islakmendilkapagi.shop
+ istagram.pl
+@@ -379,6 +384,7 @@ lxtppd.net
+ macron-polska.pl
+ macronpolska.pl
+ mail.estrovaltrion.org
++majetowniaopinie.pl
+ mammut-polska.pl
+ mankolux.org
  massagetools4u.com
- mediacdn.pl
- medicine-archive.pl
--meditationsmoebel.info
+@@ -387,8 +393,10 @@ medicine-archive.pl
  mennica-krajowa.pl
  mezogrilhouse.pl
  mezoland.com
-@@ -455,6 +450,7 @@ ogloszenie57483.pl
- olivetestates.com
- olmed-apteka.pl
- olmedaptekapl.pl
-+olx.net.pl
- omenrise.org
- omenrisestudio.org
- oncloudoutlet.pl
-@@ -462,7 +458,9 @@ online-hpsports.com
- opatulpets.pl
- orangectf.pl
- organikbisey.com
-+orlenbot.pl
- orvexistradertech.com
-+osmosisventures.pl
- otherstories-polska.pl
- otozamiana.pl
- ourteff.com
-@@ -504,6 +502,7 @@ pl-shareoffer20372.pl
- pl-smart758718581.pl
- pl5336784.pl
- pl5398784.pl
-+pl6036784.pl
- pl74583.pl
- pl748420.pl
- pl74892.pl
-@@ -549,12 +548,8 @@ przedmiot7453.pl
++miko-sklep.pl
+ miridebar.pl
+ miridehub.pl
++mitchelletamariz.com
+ mjappliancerepair.com
+ mladencommerce.com
+ modaarchive.pl
+@@ -429,7 +437,6 @@ ngfoodstufftradingllc.com
+ nimacard.com
+ nixajans.com
+ nlltonsort.shop
+-nnllw.info
+ nonimal.com
+ nordenergie.info
+ northsignales.com
+@@ -447,6 +454,7 @@ odpalsie.pl
+ odzienievip.pl
+ oestfundprosystem.com
+ oferta-alufelgi732512341.pl
++oferta005629865.rest
+ oferta312312.pl
+ oferta3262.pl
+ oferta3893.pl
+@@ -477,6 +485,7 @@ ourteff.org
+ owalalifepolska.pl
+ oysho-polska.pl
+ oyshopolska.pl
++ozendekorasyon.com
+ ozkomkompresor.com
+ pandia.pl
+ panelonline.pl
+@@ -499,6 +508,7 @@ pi-kupteraz81837287372719827371939.pl
+ pi-oferta720461829104718.pl
+ pieceart.pl
+ piresearch.info
++pix-games.pl
+ pl-delivery244.pl
+ pl-delivery247.pl
+ pl-dpd24.pl
+@@ -531,12 +541,12 @@ portalpacjentacmk.pl
+ potiadenbakery.com
+ powiatchelrnski.pl
+ pozycja3252341.pl
++ppprinting.com
+ primesim.net
+ privilegeplan.com
+ pro4371299.pl
+ procu2f.de
+ programplat-faktury.pl
+-prohubsoftware.info
+ prokade.pl
+ proptwisters.org
+ prosperon.com
+@@ -555,10 +565,10 @@ przedmiot6452343.pl
+ przedmiot7435234.pl
+ przedmiot7453.pl
  pvtsejmrp.pl
- qhumanoidrobot.com
+-qhumanoidrobot.com
  qubitcoin-software.com
--quest-confrirn-reserv.rest
--r-golsklep.pl
  radebeuler.info
  ranayadak.com
--raybanspolska.pl
--revolution-race.pl
++razemdlaizy.pl
  rhaion.com
  richessefrancaiseplatform.com
  richezixs-app.com
-@@ -586,6 +581,7 @@ seninolo.pl
- seslikaya.shop
- sessiz5.com
- sessiz6.com
-+seu.edu.pl
- shantuiankara.com
- sheetart.pl
- shirtlabor.pl
-@@ -678,7 +674,6 @@ tzcsrj.com
+@@ -573,6 +583,7 @@ rostartdesign.com
+ rower-rabat.pl
+ royals7engineering.online
+ ruhig-finlore.de
++russellhobbspolska.pl
+ ryobi-polska.pl
+ s89128729.pl
+ saatcini.com
+@@ -610,6 +621,7 @@ sklepmeblowybarak.pl
+ sklepmetalowysezam.pl
+ skpexpal.pl
+ slodkiedobro.pl
++slogui.com
+ sma82390.pl
+ smart-oferty59843.pl
+ smr182912yh.pl
+@@ -636,6 +648,7 @@ stussypoland.com.pl
+ stylearchive.pl
+ superpharmpl.pl
+ surdurulebilirlikhaberleri.com
++suvamhotel.com
+ swarovski-outlet.pl
+ switch-evistacap.com
+ switch-flarex-lab.com
+@@ -646,6 +659,7 @@ tarifasmile.com
+ tatliseskoftecisi.info
+ tatuum-archive.pl
+ tc-conieer.com
++tech-pkobp.pl
+ tekno-sistem.com
+ telkodo.pl
+ temidoro.pl
+@@ -682,7 +696,6 @@ turkeycalender.com
+ turkiyecalender.com
+ tzcsrj.com
  tzgcsj.com
- uas1-scotnect-portal.com
+-uas1-scotnect-portal.com
  uggoutlet.pl
--uniqlopolska.pl
  uniqlospolska.pl
  urhobokingdoms.com
- usluga-hubert.pl
-@@ -698,6 +693,7 @@ vibrams.pl
+@@ -703,12 +716,11 @@ vibrams.pl
  vinnersclub.net
  vire-elvonfull-system.com
  visacenterservice.com
-+volnexo.com.pl
++voiceofthepublic.com
+ volnexo.com.pl
  waliifgroup.com
  wallperfect.pl
  waltbock.com
-@@ -708,7 +704,6 @@ wazny-komunikat.pl
+-warszawamennica.pl
+-wasvk.com
+ wayofwade-polska.pl
+ wazny-komunikat.pl
  wazny-zamowienie.pl
- wearecappadocia.com
- web-cn-haixing.com
--websrmtly.com
- wedgwoodpolska.pl
- weekdaypolska.pl
- werkdsax.pl
-@@ -725,11 +720,11 @@ yatayhali.com
+@@ -725,7 +737,7 @@ wizarddogtraining.com
+ wloczesie.pl
+ wnetromia.shop
+ wodypolskie-gov.pl
+-wzatorskimobiektywie24.pl
++wszystkodlaizy.pl
+ xinglianxing.com
+ yatayhali.com
  yazhoumedia.com
- yonexpolska.pl
- youibag.com
--your-quest-details.rest
- yuccascarf.com
+@@ -735,6 +747,8 @@ yuccascarf.com
  zauriqpylonai-app.com
  zbb-haixinglive.com
  zchxzy.com
-+zerohourwarsaw.pl
++zeniusmultimedia.com
++zerohourwarsaw.com.pl
+ zerohourwarsaw.pl
  zhcn-kaifagame.com
  zifferhaintech.com
- zikirler.com
-diff --git a/sections/podejrzane_inne_oszustwa.txt b/sections/podejrzane_inne_oszustwa.txt
-index 9faf39a7a..dd8df9f26 100644
---- a/sections/podejrzane_inne_oszustwa.txt
-+++ b/sections/podejrzane_inne_oszustwa.txt
-@@ -126,7 +126,6 @@
- ||btcbank.pl^$all
- ||bulkextreme.pl^$all
- ||bursztynhome.com^$all
--||butikmaria.com^$all
- ||butikyaya.pl^$all
- ||butyasicspolska.com^$all
- ||butyjonakparis.com^$all
-@@ -256,7 +255,6 @@
- ||expansil.pl^$all
- ||expertbike.pl^$all
- ||f4u.pl^$all
--||fabryka-nagrod.com^$all
- ||facebook-zamowienia.company.site^$all
- ||fair-2sale.com^$all
- ||fajnefanty.com^$all
-@@ -908,7 +906,6 @@
- ||szamponrevita.pl^$all
- ||szybkapozyczkateraz.pl^$all
- ||szybkaupadlosc.pl^$all
--||tangoltd.com^$all
- ||tanietesteryperfum.pl^$all
- ||techfan.pl^$all
- ||telemediaa.pl^$all
-@@ -932,7 +929,6 @@
- ||timum.shop^$all
- ||tinezoe.com^$all
- ||tipanddonation.com^$all
--||titanklip.com^$all
- ||tmcg.pl^$all
- ||toleadoo.com^$all
- ||tomaszrabinski.pl^$all
-@@ -1104,7 +1100,6 @@
- ||zapachymarzen.pl^$all
- ||zapakapl.com^$all
- ||zaprojektujiwybuduj.pl^$all
--||zasnik.pl^$all
- ||zazynek.pl^$all
- ||zbadajswojsluch.pl^$all
- ||zdrowasfera.pl^$all
+diff --git a/sections/przekrety.txt b/sections/przekrety.txt
+index 020798b56..d2bdb39a7 100644
+--- a/sections/przekrety.txt
++++ b/sections/przekrety.txt
+@@ -747,7 +747,6 @@
+ ||shaverbasics.com^$all
+ ||shipgratis.eu^$all
+ ||shirem.com^$all
+-||showmediadaily.com^$all
+ ||showmeflix.com^$all
+ ||shownewsdaily.com^$all
+ ||showsplash.com^$all
+@@ -877,7 +876,6 @@
+ ||travel2days.com^$all
+ ||trusted-broker-reviews.com^$all
+ ||truthfulmilkshake.com^$all
+-||tunehub247shop.com^$all
+ ||turandka.com^$all
+ ||tv-maniak.pl^$all
+ ||tv-zalukaj.pl^$all
 diff --git a/sections/przekrety_CERT.txt b/sections/przekrety_CERT.txt
-index cfee9c0fc..d68bf23a1 100644
+index 62a485f98..84f8f0dd8 100644
 --- a/sections/przekrety_CERT.txt
 +++ b/sections/przekrety_CERT.txt
-@@ -344,8 +344,6 @@
- ||676870.eu.cc^$all
- ||681960.eu.cc^$all
- ||725619.eu.cc^$all
--||761955.pl^$all
--||761956.pl^$all
- ||762513.eu.cc^$all
- ||763817.eu.cc^$all
- ||821836.eu.cc^$all
-@@ -1552,8 +1550,6 @@
- ||alebilet.85734.sbs^$all
- ||alebilet.95835.sbs^$all
- ||alebilet.342512.sbs^$all
--||alebilet.761955.pl^$all
--||alebilet.761956.pl^$all
- ||alebilet.1515155.shop^$all
- ||alebilet.4821152.lat^$all
- ||alebilet.05819129.sbs^$all
-@@ -2535,8 +2531,6 @@
- ||allegro.0239812igi5uy7.courses^$all
- ||allegro.300129grii.courses^$all
- ||allegro.342512.sbs^$all
--||allegro.761955.pl^$all
--||allegro.761956.pl^$all
- ||allegro.912301hg45of23.homes^$all
- ||allegro.921200furush.help^$all
- ||allegro.01023012po5.click^$all
-@@ -3797,8 +3791,6 @@
- ||allegrolokalnie.564532.cfd^$all
- ||allegrolokalnie.576441gh.top^$all
- ||allegrolokalnie.654551.cfd^$all
--||allegrolokalnie.761955.pl^$all
--||allegrolokalnie.761956.pl^$all
- ||allegrolokalnie.857235.sbs^$all
- ||allegrolokalnie.879512.top^$all
- ||allegrolokalnie.879652.top^$all
-@@ -4095,7 +4087,6 @@
- ||allegrolokalnie.id-nfj23hf98g.rest^$all
- ||allegrolokalnie.id-nfjg8gh3.rest^$all
- ||allegrolokalnie.id-ngj56j9f.rest^$all
--||allegrolokalnie.id-rnfgj8ght6.rest^$all
- ||allegrolokalnie.id-t4nfz9fgjht.rest^$all
- ||allegrolokalnie.id-tkf83fgj1.rest^$all
- ||allegrolokalnie.id-tkgfhjg4jf8.rest^$all
-@@ -4765,7 +4756,6 @@
- ||allegrolokalnie.pl890123n43r.rest^$all
- ||allegrolokalnie.pl4921641nq90127n192.rest^$all
- ||allegrolokalnie.pl5396784.pl^$all
--||allegrolokalnie.pl6036784.pl^$all
- ||allegrolokalnie.pl052636388.cfd^$all
- ||allegrolokalnie.pl74356323.shop^$all
- ||allegrolokalnie.pl153247857.sbs^$all
-@@ -6574,7 +6564,6 @@
- ||bryandecker.net^$all
- ||brykiet-ekspres.com^$all
- ||brysanaco.com^$all
--||brzaskkapitelis.pl^$all
- ||brzezinskim.cyou^$all
- ||brzobyte-software.com^$all
- ||bsfxvouc.shop^$all
-@@ -10415,7 +10404,6 @@
- ||hoka-ue.top^$all
- ||holade.space^$all
- ||holavexa.com^$all
--||holidayinnjaipur.com^$all
- ||hollister-pl.pl^$all
- ||holnix.shop^$all
- ||hologpavn.store^$all
-@@ -13880,8 +13868,6 @@
- ||olx.85734.sbs^$all
- ||olx.95835.sbs^$all
- ||olx.342512.sbs^$all
--||olx.761955.pl^$all
--||olx.761956.pl^$all
- ||olx.1515155.shop^$all
- ||olx.4821152.lat^$all
- ||olx.05819129.sbs^$all
-@@ -14179,7 +14165,6 @@
- ||olx.n8flsam43.shop^$all
- ||olx.n4092.lat^$all
- ||olx.neonpages.pl^$all
--||olx.net.pl^$all
- ||olx.noferta.shop^$all
- ||olx.now-04-11-26.eu.cc^$all
- ||olx.nowe-02-11-26.eu.cc^$all
-@@ -15061,7 +15046,6 @@
- ||orkestria.click^$all
- ||orlasingle.store^$all
- ||orlenbot.com^$all
--||orlenbot.pl^$all
- ||orlenprimex-sbs.pages.dev^$all
- ||orlerripas.store^$all
- ||orlindax.com^$all
-@@ -15127,7 +15111,6 @@
- ||osmiraventurance.net^$all
- ||osmosectoventurio.com^$all
- ||osmosisventures.biz^$all
--||osmosisventures.pl^$all
- ||osmosisventuresaibot.com^$all
- ||ospwpw.sbs^$all
- ||osqfeni.digital^$all
-@@ -15696,7 +15679,6 @@
- ||pl5435sada.cfd^$all
- ||pl396931.top^$all
- ||pl869840.cfd^$all
--||pl6036784.pl^$all
- ||pl535363839oferta.sbs^$all
- ||pl2552638484.sbs^$all
- ||pl3485823421.top^$all
-@@ -17874,7 +17856,6 @@
- ||settings.reviewers.digital^$all
- ||settledtrail.com^$all
- ||settudiale.store^$all
--||seu.edu.pl^$all
- ||sevcukolina.com^$all
- ||sevcukolina.live^$all
- ||sevcukolina.net^$all
-@@ -20659,8 +20640,6 @@
- ||vinted.85734.sbs^$all
- ||vinted.95835.sbs^$all
- ||vinted.342512.sbs^$all
--||vinted.761955.pl^$all
--||vinted.761956.pl^$all
- ||vinted.1515155.shop^$all
- ||vinted.4821152.lat^$all
- ||vinted.05819129.sbs^$all
-@@ -21628,7 +21607,6 @@
+@@ -2064,7 +2064,6 @@
+ ||alebilet.oferta0328231.sbs^$all
+ ||alebilet.oferta00563985.icu^$all
+ ||alebilet.oferta930231.shop^$all
+-||alebilet.oferta005629865.rest^$all
+ ||alebilet.oferta27794691.lat^$all
+ ||alebilet.oferta84772686.shop^$all
+ ||alebilet.oferta9123873127.cfd^$all
+@@ -4339,7 +4338,6 @@
+ ||allegrolokalnie.allegrolokalnie-oferta6423453.sbs^$all
+ ||allegrolokalnie.allegrolokalnie-oferty.click^$all
+ ||allegrolokalnie.allegrolokalnie.top^$all
+-||allegrolokalnie.allegroplatnosci.pl^$all
+ ||allegrolokalnie.allkategoriaoferta421412.sbs^$all
+ ||allegrolokalnie.aukcja112.shop^$all
+ ||allegrolokalnie.aukcja122.sbs^$all
+@@ -4871,7 +4869,6 @@
+ ||allegrolokalnie.oferta5235255.cfd^$all
+ ||allegrolokalnie.oferta5253215.cfd^$all
+ ||allegrolokalnie.oferta5255255.cfd^$all
+-||allegrolokalnie.oferta005629865.rest^$all
+ ||allegrolokalnie.oferta8374172.sbs^$all
+ ||allegrolokalnie.oferta9325056.shop^$all
+ ||allegrolokalnie.oferta27794691.lat^$all
+@@ -6137,7 +6134,6 @@
+ ||app-30e9a549-7da7-440d-8bb8-f6403ac1d817.cleverapps.io^$all
+ ||app-30e9a549-7da7-440d-8bb8-f6403ac1d817.justns.ru^$all
+ ||app-55fa5aed-4c87-4a2d-ba73-9cd731016a87.cleverapps.io^$all
+-||app-pracuj.pl^$all
+ ||app-straplref026duw.app^$all
+ ||app.epicwebs.in^$all
+ ||app.financegpt.online^$all
+@@ -7465,11 +7461,9 @@
+ ||ceneo-promocje.shop^$all
+ ||ceneo-trust.shop^$all
+ ||ceneo-vip.shop^$all
+-||cennostow.pl^$all
+ ||cennovin.click^$all
+ ||cennvex.com^$all
+ ||cenowizna.com^$all
+-||cenowizna.pl^$all
+ ||cenowiznapl.com^$all
+ ||censuautoa.store^$all
+ ||centerbak.top^$all
+@@ -8697,7 +8691,6 @@
+ ||digerbiocl.store^$all
+ ||digi153.co.za^$all
+ ||digibro.net^$all
+-||digimarkt.pl^$all
+ ||dignepartenoise.com^$all
+ ||dignequotesonde.com^$all
+ ||dignishub.digital^$all
+@@ -9340,7 +9333,6 @@
+ ||dormavqerio.shop^$all
+ ||dorobkizna-ai.com^$all
+ ||dorobkizna.com^$all
+-||dorobkizna.pl^$all
+ ||dorquenal.pro^$all
+ ||dortalonix-tech.com^$all
+ ||dorvanekaibot.com^$all
+@@ -9649,7 +9641,6 @@
+ ||ek2tpms.com^$all
+ ||ek9iqj.brickster.pl^$all
+ ||ekopark.info-dis2fkt9920.cfd^$all
+-||eksperciopon.pl^$all
+ ||ekspraf.eu.cc^$all
+ ||eksprar.eu.cc^$all
+ ||ekspres.eu.cc^$all
+@@ -10386,7 +10377,6 @@
+ ||flandenzo.org^$all
+ ||flarex-400.digital^$all
+ ||flarynd.digital^$all
+-||flashandstyles.com^$all
+ ||flat-block-7efe.mortimerflorencio96022j2-70b.workers.dev^$all
+ ||flatimasto.store^$all
+ ||flaw-less.pl^$all
+@@ -10524,7 +10514,6 @@
+ ||forte-rendovale.biz^$all
+ ||fortearendova.com^$all
+ ||forteca-gier.com^$all
+-||forteca-gier.pl^$all
+ ||fortedrendovic.com^$all
+ ||fortef-rendof.com^$all
+ ||fortefrendof.com^$all
+@@ -10635,7 +10624,6 @@
+ ||fstorzv.eu.cc^$all
+ ||fstzkvd.bond^$all
+ ||fstzkvd.cyou^$all
+-||ftowydochod.pl^$all
+ ||ftxzkr.cyou^$all
+ ||ftxzrvd.eu.cc^$all
+ ||ftxzrvs.eu.cc^$all
+@@ -11721,7 +11709,6 @@
+ ||inpost-3339311.eyepixphoto.com^$all
+ ||inpost-capital-platform.com^$all
+ ||inpost-capital.org^$all
+-||inpost-paczke.pl^$all
+ ||inpost-pl.co^$all
+ ||inpost-pl.shop^$all
+ ||inpost.9852920.shop^$all
+@@ -11956,7 +11943,6 @@
+ ||irresasnor.store^$all
+ ||irtsvna.eu.cc^$all
+ ||irvstzk.bond^$all
+-||irydium-sklep.pl^$all
+ ||irzandulo.shop^$all
+ ||irzomavexio.shop^$all
+ ||isabelmarants.pl^$all
+@@ -13313,7 +13299,6 @@
+ ||majetisk.store^$all
+ ||majetkaren.com^$all
+ ||majetownia-pl.pro^$all
+-||majetowniaopinie.pl^$all
+ ||major-fundpro.com^$all
+ ||majoreance-fr.com^$all
+ ||majoreance.com^$all
+@@ -13558,7 +13543,6 @@
+ ||mikaholidaygiftas.com^$all
+ ||mikaxmasas.com^$all
+ ||mikaxmasgift.com^$all
+-||miko-sklep.pl^$all
+ ||milanovalorecapitale.pro^$all
+ ||mildebeursholm.shop^$all
+ ||milejkakrakow.com^$all
+@@ -13621,7 +13605,6 @@
+ ||mistralessorance.store^$all
+ ||mistrune.viewaura.info^$all
+ ||misty-sunset-0df7.creolacortez4809xm2.workers.dev^$all
+-||mitchelletamariz.com^$all
+ ||mitomacoun.casa^$all
+ ||miura-lounge.com^$all
+ ||mkposta.us.cc^$all
+@@ -16158,7 +16141,6 @@
+ ||oyisho.com^$all
+ ||oylumex.live^$all
+ ||ozarixtrade5pro.com^$all
+-||ozendekorasyon.com^$all
+ ||ozzpiw.harmoniously.vu^$all
+ ||p1rkcd.icu^$all
+ ||p2beom-x8ki-letl-twmt.n7.xano.io^$all
+@@ -16562,7 +16544,6 @@
+ ||pitfobenza.store^$all
+ ||pitmarketpl.shop^$all
+ ||pittupaone.store^$all
+-||pix-games.pl^$all
+ ||pixel-perfect-replay-57394.lovable.app^$all
+ ||pixelbrandmint.store^$all
+ ||pixeler.digital^$all
+@@ -17265,7 +17246,6 @@
+ ||pozcta-pollska.z2rzkg.one^$all
+ ||pp-inpost.cfd^$all
+ ||ppoctzaw.weebly.com^$all
+-||ppprinting.com^$all
+ ||pqeartucaf.shop^$all
+ ||pra7fy.careformommy.com^$all
+ ||pra7fy.vitaliksdinosaur.com^$all
+@@ -17820,7 +17800,6 @@
+ ||ravqomelixo.shop^$all
+ ||ravzunelqio.shop^$all
+ ||raypathcare.shop^$all
+-||razemdlaizy.pl^$all
+ ||razerpolska.com^$all
+ ||razzifulgo.store^$all
+ ||razziprovo.store^$all
+@@ -18383,7 +18362,6 @@
+ ||ruquier.org^$all
+ ||ruscetrans.casa^$all
+ ||rusliyi.space^$all
+-||russellhobbspolska.pl^$all
+ ||rustenkrestin-shop.pages.dev^$all
+ ||rustic-dawn.com^$all
+ ||rutewi.top^$all
+@@ -18969,7 +18947,6 @@
+ ||sling-muse.shop^$all
+ ||sliolchous.xyz^$all
+ ||sliplammos.store^$all
+-||slogui.com^$all
+ ||sloppbylin.store^$all
+ ||slovaraix-sk.info^$all
+ ||slowinskiszlak.info^$all
+@@ -19538,7 +19515,6 @@
+ ||survey-castorama.pl.waxshop.com^$all
+ ||susrukjulth.xyz^$all
+ ||suttrguara.store^$all
+-||suvamhotel.com^$all
+ ||suwws.sbs^$all
+ ||svenaredun.store^$all
+ ||svensknexflow-shop.pages.dev^$all
+@@ -19751,7 +19727,6 @@
+ ||teams-meeting-0299485.pages.dev^$all
+ ||teatre-mstudio.site^$all
+ ||teatre-mstudio.top^$all
+-||tech-pkobp.pl^$all
+ ||technovision-soft.com^$all
+ ||technowdays-08.space^$all
+ ||tecnoscros.store^$all
+@@ -21908,7 +21883,6 @@
+ ||vinted.oferta672542.icu^$all
+ ||vinted.oferta930231.shop^$all
+ ||vinted.oferta2568902.top^$all
+-||vinted.oferta005629865.rest^$all
+ ||vinted.oferta8374172.sbs^$all
+ ||vinted.oferta27794691.lat^$all
+ ||vinted.oferta9123873127.cfd^$all
+@@ -22652,7 +22626,6 @@
+ ||voceprisma.com^$all
+ ||vodacom-ai.pro^$all
+ ||voetbalshop-nlsshop.sbs^$all
+-||voiceofthepublic.com^$all
+ ||voilerendencia.space^$all
+ ||voilerendino.space^$all
  ||volatitan.live^$all
- ||volgabite.com^$all
- ||volgabyte.com^$all
--||volnexo.com.pl^$all
- ||volnexo.net^$all
- ||volno-kreditoval.org^$all
- ||volnokreditoval.com^$all
-@@ -22469,7 +22447,6 @@
- ||zerenne.net^$all
+@@ -23005,7 +22978,6 @@
+ ||wslvd3-x8ki-letl-twmt.n7.xano.io^$all
+ ||wspolnedobro.buzz^$all
+ ||wswss.top^$all
+-||wszystkodlaizy.pl^$all
+ ||wucaluki.top^$all
+ ||wugowiv.top^$all
+ ||wurbato.click^$all
+@@ -23388,7 +23360,6 @@
+ ||zenithwertstead.pro^$all
+ ||zenitpregio.digital^$all
+ ||zenitrahollow.com^$all
+-||zeniusmultimedia.com^$all
+ ||zennewinstholm-digital.pages.dev^$all
+ ||zennewinstholm.digital^$all
+ ||zenoful.com^$all
+@@ -23414,7 +23385,6 @@
+ ||zerapalosentodavoravoluma.digital^$all
+ ||zerbimissu.store^$all
  ||zero-24h.eu^$all
- ||zerohourwarsaw.com.pl^$all
--||zerohourwarsaw.pl^$all
- ||zervanero-es.com^$all
+-||zerohourwarsaw.com.pl^$all
  ||zervanero.info^$all
- ||zervanero.net^$all
+ ||zervaqonio.shop^$all
+ ||zespolgoldentime.pl^$all
