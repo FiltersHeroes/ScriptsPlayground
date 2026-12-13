@@ -1,27 +1,16 @@
 diff --git a/PPB/popupy.txt b/PPB/popupy.txt
-index e62060748..2344822b9 100644
+index 10ec06bc5..31fa9d2c0 100644
 --- a/PPB/popupy.txt
 +++ b/PPB/popupy.txt
-@@ -7,11 +7,9 @@ iobit.com##.popbg
+@@ -6,7 +6,6 @@
  6paknutrition.com,8a.pl,alfaelektro.pl,archicom.pl,atlantic.pl,badaj.to,budujmase.pl,cebit.pl,dietazliscia.pl,dlaroslin.pl,eveline.pl,ita.tools,matopat24.pl,medonetmarket.pl,monikasmulewicz.pl,rp.pl,sterkowski.pl,sympatia.onet.pl###bhr-items .bhr-image-popup-container
  6paknutrition.com,8a.pl,alfaelektro.pl,archicom.pl,atlantic.pl,badaj.to,budujmase.pl,cebit.pl,dietazliscia.pl,dlaroslin.pl,eveline.pl,ita.tools,matopat24.pl,medonetmarket.pl,monikasmulewicz.pl,rp.pl,sterkowski.pl,sympatia.onet.pl###bhr-items :is(.bhr-popup-advanced, .bhr-popup-basic):has(iframe[src*="salesmanago."])
  9c.com.pl,agagrzelak.pl,dommeblowy.com,ledco.pl,sklepdlalekarza.com,tendina.pl,warsztatogrodnika.pl###iqitpopup, #iqitpopup-overlay
 -24hurt.pl##.wt-popup, #overlay
--29aleja.pl##.popupWrap
+ 29aleja.pl##.popupWrap
  50style.pl,born2be.pl,brw.pl,butysportowe.pl,cortland.pl,crocs.pl,decathlon.pl,helios.pl,jdsports.pl,mediaexpert.pl,neonet.pl,renee.pl,sklep.sizeer.com,tvp.info##.snrs-modal-content
  50style.pl,born2be.pl,brw.pl,butysportowe.pl,cortland.pl,crocs.pl,decathlon.pl,helios.pl,jdsports.pl,mediaexpert.pl,neonet.pl,renee.pl,sklep.sizeer.com,tvp.info##.snrs-modal-wrapper:not(:has(.snrs-container-webpush, #snrs-wp-subscriber))
--80dni.pl,agroinstal.com.pl,aliholik.pl,ap-goal.pl,apgrojec.com.pl,asc-pro.pl,atomsport.pl,atutszkola.pl,badaniaprenatalne.pl,bellpolska.com.pl,bialekolnierzyki.com.pl,businesstraveller.pl,centrum-terapii.pl,codzienniefit.pl,computer-alliance.pl,dochodzeniewierzytelnosci.pl,ecochemia.pl,edbak.com,erif.pl,esportnow.pl,faktykonopne.pl,gameinn.pl,gdziejestdziecko.pl,infokonin.pl,infokonsument.pl,intercyza-blog.pl,inwestycjebudowlane.biz,ironsky.pl,jakzalozycfirmenaukrainie.com,kartanauczycielablog.pl,katechezanatana.pl,kukini.pl,lajtmobile.pl,leclerc.pl,leszekbloch.pl,maxbus.com.pl,mhtm.pl,monikahonory.pl,odroczenie-kary.pl,pandrwal.pl,pantabletka.pl,pierwsze-kroki.com,poloniawroclaw.pl,przedszkolankowo.pl,psychologiazycia.com,radiowarszawa.com.pl,remekdabrowski.pl,sds-automatyka.pl,sherlocktrafika.pl,spjawna.pl,spkomandytowa.pl,stanprawnynieruchomosci.pl,studiosante.pl,towsrodku.pl,villacarpatia.com,wspa.pl,wspolnotakrzyzasmolec.pl,zabieganamama.com,zadowolonypacjent.pl,zarzadwspolcezoo.pl,zatorland.pl,zobraczkaczybez.pl##.spu-box, .spu-bg
-+80dni.pl,agroinstal.com.pl,aliholik.pl,ap-goal.pl,apgrojec.com.pl,asc-pro.pl,atomsport.pl,atutszkola.pl,badaniaprenatalne.pl,bellpolska.com.pl,bialekolnierzyki.com.pl,businesstraveller.pl,centrum-terapii.pl,codzienniefit.pl,computer-alliance.pl,dochodzeniewierzytelnosci.pl,ecochemia.pl,edbak.com,erif.pl,esportnow.pl,faktykonopne.pl,gdziejestdziecko.pl,infokonin.pl,infokonsument.pl,intercyza-blog.pl,inwestycjebudowlane.biz,ironsky.pl,jakzalozycfirmenaukrainie.com,kartanauczycielablog.pl,katechezanatana.pl,kukini.pl,lajtmobile.pl,leclerc.pl,leszekbloch.pl,maxbus.com.pl,mhtm.pl,monikahonory.pl,odroczenie-kary.pl,pandrwal.pl,pantabletka.pl,pierwsze-kroki.com,poloniawroclaw.pl,przedszkolankowo.pl,psychologiazycia.com,radiowarszawa.com.pl,remekdabrowski.pl,sds-automatyka.pl,sherlocktrafika.pl,spjawna.pl,spkomandytowa.pl,stanprawnynieruchomosci.pl,studiosante.pl,towsrodku.pl,villacarpatia.com,wspa.pl,wspolnotakrzyzasmolec.pl,zabieganamama.com,zadowolonypacjent.pl,zarzadwspolcezoo.pl,zatorland.pl,zobraczkaczybez.pl##.spu-box, .spu-bg
- 1000dni.pl###news-popup
- aasapolska.pl###leave-page-modal
- aba-sport.pl,alpinsklep.pl,apteka-natura.eu,autochemia.pl,avaro.pl,barokko.pl,bludshop.com,blueskypolska.pl,bogulandia.pl,bugo.pl,butosklep.pl,butylukow.pl,cafeborowka.pl,californiaskateshop.pl,candleworld.com.pl,cosslodkiego.com.pl,cyfra.eu,czasnabuty.pl,damizabawki.pl,denicler.eu,divanii.pl,dowarsztatu.com,e-baseus.com,e-megasport.com,efutro.com.pl,gratoria.pl,groomer.com.pl,hile.pl,hydromech.eu,korob.pl,ksiegarnia-edukacyjna.pl,kupbuty.com,littlejungle.pl,malowanebiela.pl,megazoologiczny.pl,ozonee.pl,pakolorente.com,partneragdrtv.com.pl,pepegi.eu,pomocna24.pl,portalokienny.pl,rovicky.eu,sestimi.pl,sewel.pl,shop.s-a.pl,sportowybazar.pl,stili.pl,surgepolonia.pl,twojeobuwie.pl,ulubionabielizna.pl,unbrokenstore.com,vitasport.pl,wispol.eu###topLayerBackDrop, .iai-toplayer__background
-@@ -24,12 +22,12 @@ activejet.pl###newsleterKontener, .newsletterBox
- activeshop.com.pl##.popupid21
- activlab.pl,porta.com.pl##.bhr-board:has(.type--POPUP)
- adamkuncicki.pl###listfusion_popup_lightbox_main
--adamspa.pl,alkalicznystylzycia.com,angelius.pl,elektoralna.pl,horeca.ban-food.pl,hospicjum-podkarpackie.pl,inspiringsolutions.pl,kompleksowausluga.pl,passion.pl,qagile.pl##.ppsPopupShell, #ppsPopupBgOverlay
-+adamspa.pl,alkalicznystylzycia.com,angelius.pl,elektoralna.pl,hospicjum-podkarpackie.pl,inspiringsolutions.pl,kompleksowausluga.pl,passion.pl,qagile.pl##.ppsPopupShell, #ppsPopupBgOverlay
- addhost.pl##.fsp-wrapper
+@@ -28,7 +27,7 @@ addhost.pl##.fsp-wrapper
  addons.opera.com,altair.com.pl,atcdevelopment.pl,bankobranie.blogspot.com,bobbyburger.pl###overlay
  admiraltax.pl##iframe[id][src*="popups.landingi.com/api/popups/"]
  adra.pl,agro-rolnik.pl,agroefekt.pl,agrosiec.pl,apaczka.pl,blog.lh.pl,dekanex.pl,dobroplast.pl,dzisiajwgliwicach.pl,elus.pl,estante.pl,g2aarena.pl,gazetasenior.pl,gf24.pl,glokalna.pl,komputerowapasja.pl,konopia-med.pl,ksm.org.pl,ladnebebe.pl,lalorraine.pl,lukasiewicz.gov.pl,neworleans.pl,niw.gov.pl,no44.pl,pantabletka.pl,pewnedrzwi.pl,polska-ie.com,prostamol.pl,sedna.pl,siecprzedsiebiorczychkobiet.pl,sklep.lancray.pl,skslegal.pl,sulmierzyce.info,sw-rita.pl,techfresh.pl,techsetter.pl,uroda.in,vratislavia-medica.pl,zostanwpolsce.com###sgpb-popup-dialog-main-div-wrapper, .sgpb-popup-overlay
@@ -30,17 +19,25 @@ index e62060748..2344822b9 100644
  adria-art.pl###overlay, .popup.newsletter
  adventuresports.pl##seguno-popup.__seguno-popup-wrapper
  agamasmaka.pl##.et_bloom_auto_popup.et_bloom_flyin
-@@ -218,7 +216,7 @@ chillglobal.pl##.bounceright-popup-acm.popup-acm
- chinytolubie.pl##.ui-dialog-titlebar-close, .ui-widget-overlay
- chinytolubie.pl,cyberprofilaktyka.pl,kalkulatorkalorii.net,lellek.pl,maxcom.pl,pl.natec-zone.com,sunew.pl##div[data-gr="popup-container"] { display: none !important }
- chinytolubie.pl,cyberprofilaktyka.pl,kalkulatorkalorii.net,lellek.pl,maxcom.pl,pl.natec-zone.com,sunew.pl##div[data-gr="popup-container"] { remove: true }
--chocholowskietermy.pl,grailpoint.com,hoho.sklep.pl,hurtowniarolnicza.pl,instalacjebudowlane.pl,max4.pl,outhorn.com,przegladbaltycki.pl,salonyhoff.pl,sklep.chomik.pl,wentylacyjny.pl,wydawnictwomartel.pl,zapachdomu.pl##.simplemodal-container, .simplemodal-overlay
-+chocholowskietermy.pl,grailpoint.com,hurtowniarolnicza.pl,instalacjebudowlane.pl,max4.pl,outhorn.com,przegladbaltycki.pl,salonyhoff.pl,sklep.chomik.pl,wentylacyjny.pl,wydawnictwomartel.pl,zapachdomu.pl##.simplemodal-container, .simplemodal-overlay
- cholewinski.com###egnewsletter_popup_container.egnewsletter-popup-container
- chopin.polskieradio.pl##div[class^="MarathonPopup_curtain_"]
- chronpesel.pl##.wh-popUp-overlay
+@@ -147,7 +146,7 @@ barokko.pl,butylukow.pl,korob.pl###tws_i_2
+ batom.pl##div[class*="Modal__ModalPortalStyled-sc-"]
+ bazarek-deco.com.pl###NewsPop
+ bdl.lasy.gov.pl##.blockPage.blockMsg.blockUI, .blockOverlay.blockUI
+-beardman.pl,polskicaravaning.pl,swiatopon.info,warsztat.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl###newsletter-popup-wrapper
++beardman.pl,polskicaravaning.pl,warsztat.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl###newsletter-popup-wrapper
+ beardman.pl,subiektywnieofinansach.pl###newsletter-overlay
+ beliani.pl###front_overlay_subscription
+ bemuke.pl##div[id^="tws_i_"]
+@@ -661,7 +660,6 @@ poczta.interia.pl##.app-promo
+ poczta.interia.pl##.appPromo-container
+ poczta.interia.pl##.push-prompt.overlay, #overlay-background
+ pocztazdrowia.pl###overlay2, #overlayFlex22
+-podaj.to###popupbottom
+ podravka.pl##.js-popup
+ podrywaj.org##.modal_wrapper
+ podworko.nivea.pl###pobierz-apke-popup
 diff --git a/PPB/popupy_sieciowe.txt b/PPB/popupy_sieciowe.txt
-index 758ff83e3..55a3d2bd0 100644
+index 758ff83e3..77574eb5f 100644
 --- a/PPB/popupy_sieciowe.txt
 +++ b/PPB/popupy_sieciowe.txt
 @@ -19,7 +19,6 @@
@@ -51,7 +48,7 @@ index 758ff83e3..55a3d2bd0 100644
  ||apaczka.pl/theme/default/lightbox.min.css
  ||audio.com.pl/media/jui/js/jquery.cookie.min.js
  ||autodoc.pl/ajax/popup/on_leave
-@@ -44,13 +43,11 @@
+@@ -44,7 +43,6 @@
  ||heuristic.pl/css/magnific-popup.css
  ||home-you.com/themes/hy/popup/jquery.popup.js
  ||ibuk.pl/public/desktop/js/contentJs/aapopup.js
@@ -59,13 +56,23 @@ index 758ff83e3..55a3d2bd0 100644
  ||izigsm.pl/js/newsletterpop.js
  ||jednoslad.pl/wp-content/plugins/custom-fan-gate-plugin/css/style.css
  ||jsystems.pl/resources/js/modal.js
- ||kbhakord.pl/sites/all/modules/popup_announcement/popup_announcement.js
- ||kierunekspozywczy.pl/js/magnific-popup/jquery.magnific-popup.js
--||kuchenny.com.pl/popup/js/jquery.simplemodal.js
+@@ -53,7 +51,6 @@
+ ||kuchenny.com.pl/popup/js/jquery.simplemodal.js
  ||liceum.org.pl/modules/mod_mh_ajax_popup/js/mhap.js
  ||losyziemi.pl/?spu_action=spu_load&lang=
- ||m-wierchomla.youlead.pl/ylcustom.js
-@@ -73,13 +70,11 @@
+-||m-wierchomla.youlead.pl/ylcustom.js
+ ||mailing.terapiasokami.pl/site2/subskrybenci_terapii_sokami
+ ||makita.sklep.pl/szablony/standardowy.rwd/exit-popup/scripts/main.js
+ ||mamstartup.pl/newsletter/popup
+@@ -65,7 +62,6 @@
+ ||nivea.pl/-/proxy/web/*/nivea-club-pf/popup/*$xmlhttprequest
+ ||phf-bosch.pl/kartki/kartki.js
+ ||player.vimeo.com/video/*?autoplay=1$subdocument,domain=fakro.pl
+-||podaj.to/content/js/facebook.min.js
+ ||popup.bitdefender.pl^$popup,subdocument
+ ||popups.landingi.com/api/v2/website/add-popups$xmlhttprequest,domain=marketplanet.pl
+ ||portalhodowcy.pl/plugins/system/jcemediabox/themes/standard/popup.html
+@@ -73,13 +69,11 @@
  ||proto.pl/popup_newsletter/settings
  ||regus.pl/Home/OnExitModal$xmlhttprequest
  ||salaterka.pl/wp-content/plugins/optin-cat-personal-wp/assets/vendor/featherlight/release/featherlight.min.js
@@ -79,3 +86,16 @@ index 758ff83e3..55a3d2bd0 100644
  ||virgobooks.pl/modules/advancedpopupcreator/lib/fancybox/jquery.fancybox.transitions.js
  ||woblink.com/js/newsletterPopup.js
  ||wszystkookotach.pl/wp-content/plugins/popslide/assets/js/front.js
+diff --git a/PPB/push_sieciowe.txt b/PPB/push_sieciowe.txt
+index 7cbcd219e..459df013a 100644
+--- a/PPB/push_sieciowe.txt
++++ b/PPB/push_sieciowe.txt
+@@ -14,7 +14,7 @@
+ /store/web-push-settings$xmlhttprequest,domain=adventuresports.pl
+ /sw-push.js$script,domain=medonet.pl
+ /sw-rmf-push.js$script,domain=rmf.fm|rmf24.pl|rmfclassic.pl|rmfmaxxx.pl|rmfon.pl
+-/sw.js$domain=adaware.com|optes.pl|podaj.to|taniesoczewki.pl
++/sw.js$domain=adaware.com|optes.pl|taniesoczewki.pl
+ /web-push-odin/web-push-odin-pre.$script,domain=binance.com
+ /web-push/*$xmlhttprequest,domain=brw.pl|eobuwie.com.pl|military.pl
+ @@/sw.js$domain=youtube.com

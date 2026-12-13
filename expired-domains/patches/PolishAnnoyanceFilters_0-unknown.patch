@@ -1,8 +1,8 @@
 diff --git a/PPB/inne.txt b/PPB/inne.txt
-index 6812b5257..5eb667738 100644
+index 94890a6f2..15d5c0a32 100644
 --- a/PPB/inne.txt
 +++ b/PPB/inne.txt
-@@ -545,7 +545,6 @@ komorkomat.pl##.compare_widget_box, .single-post-inner .animated[href="https://k
+@@ -547,7 +547,6 @@ komorkomat.pl##.compare_widget_box, .single-post-inner .animated[href="https://k
  komorkomat.pl#?#.post-content h3:has-text(> >>)
  komputery.cieszyn.pl###serwisbok
  komputronik.pl,kresy.pl,spaceads.pl,spirulina.pl##.avia-post-nav
@@ -11,7 +11,7 @@ index 6812b5257..5eb667738 100644
  kornik.com.pl###katalog-drzwi
  korzystneit.pl,shark.sklep.pl,sklep.milicon.eu###cartBox
 diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
-index bf023cc3d..fc6cff970 100644
+index 7d7da22c0..26e133d71 100644
 --- a/PPB/newslettery_nie_popupy.txt
 +++ b/PPB/newslettery_nie_popupy.txt
 @@ -828,7 +828,6 @@ konfederacjalewiatan.pl###bazo_form_popup0
@@ -22,7 +22,7 @@ index bf023cc3d..fc6cff970 100644
  kormoran-rowy.pl##.site-footer__row--top > .inner-section > .align-right.site-footer__col
  koszulkomat.eu##div.group:nth-of-type(5)
  koszulkowo.com##.sec--foot__main__box:nth-of-type(2)
-@@ -1053,7 +1052,6 @@ multiform.pl###mainContact .writeToUs
+@@ -1055,7 +1054,6 @@ multiform.pl###mainContact .writeToUs
  muratorplus.pl##.right > form > button
  muszakski.com.pl###zr_footer_newsletter
  muve.pl##.newsl-box
@@ -31,7 +31,7 @@ index bf023cc3d..fc6cff970 100644
  muzyczneradio.pl##.newsletter.col-md-3
  muzykotekaszkolna.pl##.nl-subscribe
 diff --git a/PPB/strzalki.txt b/PPB/strzalki.txt
-index 6ed21502c..a6970590d 100644
+index 30450bf98..45a755614 100644
 --- a/PPB/strzalki.txt
 +++ b/PPB/strzalki.txt
 @@ -46,7 +46,7 @@ airwick.pl###top-btn
@@ -61,7 +61,13 @@ index 6ed21502c..a6970590d 100644
  depositphotos.com##button[aria-label="Do góry"]
  deubaxxlshop.pl###scrolltopbutton
  dhl.com##.c-go-to-top-button
-@@ -257,12 +257,11 @@ doktormonika.pl###page-gotop.page-gotop
+@@ -252,17 +252,16 @@ dns.pl##footer + button[class=""]
+ dobra-mama.pl###top-to-bottom
+ dobramine.com##.to_top_link
+ dobrzemieszkaj.pl###gallery > .circle
+-docs.github.com,jbc.bj.uj.edu.pl,sbc.org.pl,zakupy.auchan.pl##button[class*="scroll-to-top"]
++docs.github.com,jbc.bj.uj.edu.pl,zakupy.auchan.pl##button[class*="scroll-to-top"]
+ doktormonika.pl###page-gotop.page-gotop
  domdlaciebie.com.pl##.fix-scroll-top
  domenergo.com###to-to
  domoferm.com##.Footer-btnPageTop
@@ -85,24 +91,7 @@ index 6ed21502c..a6970590d 100644
  erkado.pl##.skip--top
  erli.pl###root > header ~ button:has(> svg:only-child):has(~ footer)
  ervegan.com##.top
-@@ -354,7 +353,6 @@ fundacjapestka.pl,gisplay.pl,iform4u.com##.back__top
- funduszeue.wzp.pl,mixit.pl,plus.pl###scroll-up-btn
- funer.com.pl###backtotop
- galeriakatowicka.eu###js-scroll-to
--gama-sklep.com.pl##.go-to-top-page
- gandalf.com.pl,in4.pl,mediastar.pl,motobros.pl###goup
- garneczki.pl,nq.pl##.go-to-up
- gazeta-fotograficzna.org,gmoto.pl,iberogast.pl,mp.pl###top-link-block
-@@ -396,7 +394,7 @@ gpcodziennie.pl##.col-md-2
- gralandia.tv##img[src$="/images/arrow.png"]
- green-fields.pl##.gf-back-to-top
- greencell.global###js-top
--gromgroup.pl,silesiasa.pl,singraph.pl,srw.org.pl###scroll-top-btn
-+gromgroup.pl,silesiasa.pl,singraph.pl###scroll-top-btn
- groupon.pl###ls-back-to-top
- grupa.unimet.pl,kosciolpalmarianski.org###ht-back-top
- gry-online.pl,muve.pl###return-up
-@@ -488,7 +486,6 @@ komputronik.pl##aside button:has(.i-arrow-circle-up)
+@@ -488,7 +487,6 @@ komputronik.pl##aside button:has(.i-arrow-circle-up)
  kongresobywatelski.pl##.top-btn
  konskowola.info.pl###scrollUpBtn
  kontakty.info.pl##.top-to
@@ -110,7 +99,7 @@ index 6ed21502c..a6970590d 100644
  kosmetyczna-hedonistka.blogspot.com##.totop-arrow
  krainaoszczedzania.pl###finoScroll
  krakow.pl###footer-scroll-up
-@@ -659,7 +656,6 @@ organichouse.eu,podrogach.pl###ssttbutton
+@@ -659,7 +657,6 @@ organichouse.eu,podrogach.pl###ssttbutton
  ostredyzury.pl,zus.info.pl##.sm-up-container
  otoagent.pl,targiehandlu.pl##button[aria-label="scroll back to top"]
  ottobest.pl###xo-scroll2top
@@ -127,15 +116,6 @@ index 003cd5bbf..1b0cd3adc 100644
  /wp-content/plugins/dynamic-to-top/js/dynamic.to.top.min.js
  /wp-content/plugins/scroll-back-to-top/assets/js/scroll-back-to-top.js
 -||back-to-top.appspot.$subdocument
-diff --git a/PPB/strzalki_sieciowe.txt b/PPB/strzalki_sieciowe.txt
-index de4432e6f..3d7e5403b 100644
---- a/PPB/strzalki_sieciowe.txt
-+++ b/PPB/strzalki_sieciowe.txt
-@@ -7,4 +7,3 @@
- ||loteriainpost.pl/images/up.png
- ||tapeciarnia.pl/img/do_gory.png
- ||tomaszek.pl/index_pliki/top.png
--||turek.net.pl/js/default/scroll_to_top.js
 diff --git a/PPB/uBO_AG/popupy_suplement.txt b/PPB/uBO_AG/popupy_suplement.txt
 index b382ddd90..cde177b0f 100644
 --- a/PPB/uBO_AG/popupy_suplement.txt
@@ -149,15 +129,3 @@ index b382ddd90..cde177b0f 100644
  koty.pl,psy.pl##.ReactModal__Overlay:has(a[href*="/newsletter"])
  koty.pl,psy.pl##:root[style], body[class*="Modal"]:style(position: static !important; overflow-y: auto !important)
  krasnal.sklep.pl,nerdstore.pl##+js(set-cookie, posnewsletterpopup, 1)
-diff --git a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-index 9d7db4594..67448a3e9 100644
---- a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-+++ b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-@@ -271,7 +271,6 @@ freeconvert.com###ZohodeskWidgetPlaceholder
- fsmm.pl##body > .contactform
- fundacjakibica.pl###contact_rozwin
- galskor.com###yotpo_testimonials_btn
--gama-sklep.com.pl##footer > .contact-element
- gamer-zone.pl##.gz-contact-widget
- gamerweb.pl##.zoxrel.left.zox-post-soc-list
- gandalf.com.pl##.fb_dialog_advanced
