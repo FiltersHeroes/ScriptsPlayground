@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "55 23 * * 0"
+      timezone: 'Europe/Warsaw'
 jobs:
   letsgo:
     runs-on: ubuntu-latest

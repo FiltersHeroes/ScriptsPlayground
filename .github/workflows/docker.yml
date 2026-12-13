@@ -4,6 +4,7 @@ on:
   workflow_dispatch: null
   schedule:
     - cron: "55 23 * * 6"
+      timezone: 'Europe/Warsaw'
 
 permissions:
   packages: write
