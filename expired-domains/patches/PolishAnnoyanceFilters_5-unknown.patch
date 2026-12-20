@@ -1,101 +1,32 @@
-diff --git a/PPB/popupy.txt b/PPB/popupy.txt
-index 10ec06bc5..31fa9d2c0 100644
---- a/PPB/popupy.txt
-+++ b/PPB/popupy.txt
-@@ -6,7 +6,6 @@
- 6paknutrition.com,8a.pl,alfaelektro.pl,archicom.pl,atlantic.pl,badaj.to,budujmase.pl,cebit.pl,dietazliscia.pl,dlaroslin.pl,eveline.pl,ita.tools,matopat24.pl,medonetmarket.pl,monikasmulewicz.pl,rp.pl,sterkowski.pl,sympatia.onet.pl###bhr-items .bhr-image-popup-container
- 6paknutrition.com,8a.pl,alfaelektro.pl,archicom.pl,atlantic.pl,badaj.to,budujmase.pl,cebit.pl,dietazliscia.pl,dlaroslin.pl,eveline.pl,ita.tools,matopat24.pl,medonetmarket.pl,monikasmulewicz.pl,rp.pl,sterkowski.pl,sympatia.onet.pl###bhr-items :is(.bhr-popup-advanced, .bhr-popup-basic):has(iframe[src*="salesmanago."])
- 9c.com.pl,agagrzelak.pl,dommeblowy.com,ledco.pl,sklepdlalekarza.com,tendina.pl,warsztatogrodnika.pl###iqitpopup, #iqitpopup-overlay
--24hurt.pl##.wt-popup, #overlay
- 29aleja.pl##.popupWrap
- 50style.pl,born2be.pl,brw.pl,butysportowe.pl,cortland.pl,crocs.pl,decathlon.pl,helios.pl,jdsports.pl,mediaexpert.pl,neonet.pl,renee.pl,sklep.sizeer.com,tvp.info##.snrs-modal-content
- 50style.pl,born2be.pl,brw.pl,butysportowe.pl,cortland.pl,crocs.pl,decathlon.pl,helios.pl,jdsports.pl,mediaexpert.pl,neonet.pl,renee.pl,sklep.sizeer.com,tvp.info##.snrs-modal-wrapper:not(:has(.snrs-container-webpush, #snrs-wp-subscriber))
-@@ -28,7 +27,7 @@ addhost.pl##.fsp-wrapper
- addons.opera.com,altair.com.pl,atcdevelopment.pl,bankobranie.blogspot.com,bobbyburger.pl###overlay
- admiraltax.pl##iframe[id][src*="popups.landingi.com/api/popups/"]
- adra.pl,agro-rolnik.pl,agroefekt.pl,agrosiec.pl,apaczka.pl,blog.lh.pl,dekanex.pl,dobroplast.pl,dzisiajwgliwicach.pl,elus.pl,estante.pl,g2aarena.pl,gazetasenior.pl,gf24.pl,glokalna.pl,komputerowapasja.pl,konopia-med.pl,ksm.org.pl,ladnebebe.pl,lalorraine.pl,lukasiewicz.gov.pl,neworleans.pl,niw.gov.pl,no44.pl,pantabletka.pl,pewnedrzwi.pl,polska-ie.com,prostamol.pl,sedna.pl,siecprzedsiebiorczychkobiet.pl,sklep.lancray.pl,skslegal.pl,sulmierzyce.info,sw-rita.pl,techfresh.pl,techsetter.pl,uroda.in,vratislavia-medica.pl,zostanwpolsce.com###sgpb-popup-dialog-main-div-wrapper, .sgpb-popup-overlay
--adresy.um.warszawa.pl,mapa.um.warszawa.pl,ulice.um.warszawa.pl###init_info[style], #komunikat[style]
-+mapa.um.warszawa.pl###init_info[style], #komunikat[style]
- adria-art.pl###overlay, .popup.newsletter
- adventuresports.pl##seguno-popup.__seguno-popup-wrapper
- agamasmaka.pl##.et_bloom_auto_popup.et_bloom_flyin
-@@ -147,7 +146,7 @@ barokko.pl,butylukow.pl,korob.pl###tws_i_2
- batom.pl##div[class*="Modal__ModalPortalStyled-sc-"]
- bazarek-deco.com.pl###NewsPop
- bdl.lasy.gov.pl##.blockPage.blockMsg.blockUI, .blockOverlay.blockUI
--beardman.pl,polskicaravaning.pl,swiatopon.info,warsztat.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl###newsletter-popup-wrapper
-+beardman.pl,polskicaravaning.pl,warsztat.pl,wiadomoscihandlowe.pl,wiadomoscikosmetyczne.pl###newsletter-popup-wrapper
- beardman.pl,subiektywnieofinansach.pl###newsletter-overlay
- beliani.pl###front_overlay_subscription
- bemuke.pl##div[id^="tws_i_"]
-@@ -661,7 +660,6 @@ poczta.interia.pl##.app-promo
- poczta.interia.pl##.appPromo-container
- poczta.interia.pl##.push-prompt.overlay, #overlay-background
- pocztazdrowia.pl###overlay2, #overlayFlex22
--podaj.to###popupbottom
- podravka.pl##.js-popup
- podrywaj.org##.modal_wrapper
- podworko.nivea.pl###pobierz-apke-popup
-diff --git a/PPB/popupy_sieciowe.txt b/PPB/popupy_sieciowe.txt
-index 758ff83e3..77574eb5f 100644
---- a/PPB/popupy_sieciowe.txt
-+++ b/PPB/popupy_sieciowe.txt
-@@ -19,7 +19,6 @@
- /wp-content/plugins/popups/public/assets/js/public.js$domain=pierwsze-kroki.com|ps4site.pl
- /wp-content/plugins/wordpress-popup/js/public.min.js$domain=dobremiejsce.org|kwiaciarnia-rikka.pl
- /wp-includes/js/backbone.min.js$script,~third-party,domain=expander.pl
--||a-masterlease.youlead.pl/api/query/popup/SettingsForPopups$script,domain=master1.pl
- ||apaczka.pl/theme/default/lightbox.min.css
- ||audio.com.pl/media/jui/js/jquery.cookie.min.js
- ||autodoc.pl/ajax/popup/on_leave
-@@ -44,7 +43,6 @@
- ||heuristic.pl/css/magnific-popup.css
- ||home-you.com/themes/hy/popup/jquery.popup.js
- ||ibuk.pl/public/desktop/js/contentJs/aapopup.js
--||img.babsft.com/site/images/babylon10/translation/popupScript.js
- ||izigsm.pl/js/newsletterpop.js
- ||jednoslad.pl/wp-content/plugins/custom-fan-gate-plugin/css/style.css
- ||jsystems.pl/resources/js/modal.js
-@@ -53,7 +51,6 @@
- ||kuchenny.com.pl/popup/js/jquery.simplemodal.js
- ||liceum.org.pl/modules/mod_mh_ajax_popup/js/mhap.js
- ||losyziemi.pl/?spu_action=spu_load&lang=
--||m-wierchomla.youlead.pl/ylcustom.js
- ||mailing.terapiasokami.pl/site2/subskrybenci_terapii_sokami
- ||makita.sklep.pl/szablony/standardowy.rwd/exit-popup/scripts/main.js
- ||mamstartup.pl/newsletter/popup
-@@ -65,7 +62,6 @@
- ||nivea.pl/-/proxy/web/*/nivea-club-pf/popup/*$xmlhttprequest
- ||phf-bosch.pl/kartki/kartki.js
- ||player.vimeo.com/video/*?autoplay=1$subdocument,domain=fakro.pl
--||podaj.to/content/js/facebook.min.js
- ||popup.bitdefender.pl^$popup,subdocument
- ||popups.landingi.com/api/v2/website/add-popups$xmlhttprequest,domain=marketplanet.pl
- ||portalhodowcy.pl/plugins/system/jcemediabox/themes/standard/popup.html
-@@ -73,13 +69,11 @@
- ||proto.pl/popup_newsletter/settings
- ||regus.pl/Home/OnExitModal$xmlhttprequest
- ||salaterka.pl/wp-content/plugins/optin-cat-personal-wp/assets/vendor/featherlight/release/featherlight.min.js
--||sklep.jack-wolfskin.pl/*/js/newsletter-modal-
- ||sklep.rms.pl/js/rms_copy_copy/popup.js
- ||sky-shop.pl/view/scripts/sweetalert/dist/sweetalert.min.js
- ||starter.net.pl/wp-content/plugins/modal-window/assets/css/style.min.css
- ||super-toys.pl/javascript/banner_popup.php
- ||superkoszyk.pl/media/nl_modal/js/delay1page.js
--||v2.getall.pl/modules/popup/*$domain=skladaniekomputera.pl
- ||virgobooks.pl/modules/advancedpopupcreator/lib/fancybox/jquery.fancybox.transitions.js
- ||woblink.com/js/newsletterPopup.js
- ||wszystkookotach.pl/wp-content/plugins/popslide/assets/js/front.js
-diff --git a/PPB/push_sieciowe.txt b/PPB/push_sieciowe.txt
-index 7cbcd219e..459df013a 100644
---- a/PPB/push_sieciowe.txt
-+++ b/PPB/push_sieciowe.txt
-@@ -14,7 +14,7 @@
- /store/web-push-settings$xmlhttprequest,domain=adventuresports.pl
- /sw-push.js$script,domain=medonet.pl
- /sw-rmf-push.js$script,domain=rmf.fm|rmf24.pl|rmfclassic.pl|rmfmaxxx.pl|rmfon.pl
--/sw.js$domain=adaware.com|optes.pl|podaj.to|taniesoczewki.pl
-+/sw.js$domain=adaware.com|optes.pl|taniesoczewki.pl
- /web-push-odin/web-push-odin-pre.$script,domain=binance.com
- /web-push/*$xmlhttprequest,domain=brw.pl|eobuwie.com.pl|military.pl
- @@/sw.js$domain=youtube.com
+diff --git a/PPB/uBO_AG/inne_Firefox.txt b/PPB/uBO_AG/inne_Firefox.txt
+index eb53bafa6..c66892265 100644
+--- a/PPB/uBO_AG/inne_Firefox.txt
++++ b/PPB/uBO_AG/inne_Firefox.txt
+@@ -1,4 +1,3 @@
+-pacjent.gov.pl##:matches-media((max-width: 639px)) footer picture source[srcset*="/2019-08/unia-europejska-mobile_0.svg"]:remove()
+ wbgroup.pl##:matches-media((max-width: 999px)) header > .Header-content:style(display: flex !important)
+ youtube.com##html:not([dark]) #guide-inner-content:style(scrollbar-color: #000 #0000 !important)
+ youtube.com##html[dark] #guide-inner-content:style(scrollbar-color: #999 #9990 !important)
+diff --git a/PPB/uBO_AG/inne_suplement.txt b/PPB/uBO_AG/inne_suplement.txt
+index b7692cb17..61f93132b 100644
+--- a/PPB/uBO_AG/inne_suplement.txt
++++ b/PPB/uBO_AG/inne_suplement.txt
+@@ -5,8 +5,8 @@
+ ~1login.wp.pl,~poczta.wp.pl,wp.pl,~www.wp.pl##div > div > span ~ a[href*="wlacz-tryb-ciemny-"]:upward(2)
+ ~1login.wp.pl,~poczta.wp.pl,wp.pl,~www.wp.pl##div > div > span ~ a[href="undefined"]:has-text(Jak to działa?):upward(2)
+ 4mats.pl##html, body:style(overflow-y: auto !important)
+-agmar.biz.pl,airdron-polska.pl,awans-bhp.pl,boczkinabok.pl,brzeszcze.pl,caso-germany.pl,ceneo.pl,cukierniabezowa.pl,devdesign.pl,domkorkowy.com,e-marcom.pl,e.ziebice.pl,fury-zone.com,genelab.pl,grajewo.net.pl,intibs.pl,ironsky.pl,komputerytriton.pl,kuradomowa.net,minecraft.net,mojaholandia.nl,mokrenosy.pl,narcyz.com.pl,nuty-zapachowe.pl,oliwowo.pl,otop.org.pl,paralympic.org.pl,passion.pl,piaseckigagala.pl,promodor.pl,psi.wroc.pl,rsrh-radom.pl,sanier.pl,softwaresystem.pl,techmlek.com.pl,timberwolf.pl,twojsezam.pl,wdrozenia-magento.pl,wsparciemagento.pl,www.consil.com.pl##div[id^="ascrail"]:not([id$="-hr"])
+-agmar.biz.pl,airdron-polska.pl,awans-bhp.pl,boczkinabok.pl,brzeszcze.pl,caso-germany.pl,ceneo.pl,cukierniabezowa.pl,devdesign.pl,domkorkowy.com,e-marcom.pl,e.ziebice.pl,fury-zone.com,genelab.pl,grajewo.net.pl,intibs.pl,ironsky.pl,komputerytriton.pl,kuradomowa.net,minecraft.net,mojaholandia.nl,mokrenosy.pl,narcyz.com.pl,nuty-zapachowe.pl,oliwowo.pl,otop.org.pl,paralympic.org.pl,passion.pl,piaseckigagala.pl,promodor.pl,psi.wroc.pl,rsrh-radom.pl,sanier.pl,softwaresystem.pl,techmlek.com.pl,timberwolf.pl,twojsezam.pl,wdrozenia-magento.pl,wsparciemagento.pl,www.consil.com.pl##html[style*="overflow"]:style(overflow-y: auto !important)
++agmar.biz.pl,airdron-polska.pl,awans-bhp.pl,boczkinabok.pl,brzeszcze.pl,caso-germany.pl,ceneo.pl,cukierniabezowa.pl,devdesign.pl,domkorkowy.com,e-marcom.pl,e.ziebice.pl,fury-zone.com,genelab.pl,grajewo.net.pl,intibs.pl,ironsky.pl,komputerytriton.pl,kuradomowa.net,minecraft.net,mojaholandia.nl,mokrenosy.pl,nuty-zapachowe.pl,oliwowo.pl,otop.org.pl,paralympic.org.pl,passion.pl,piaseckigagala.pl,promodor.pl,rsrh-radom.pl,sanier.pl,softwaresystem.pl,techmlek.com.pl,timberwolf.pl,twojsezam.pl,wdrozenia-magento.pl,wsparciemagento.pl,www.consil.com.pl##div[id^="ascrail"]:not([id$="-hr"])
++agmar.biz.pl,airdron-polska.pl,awans-bhp.pl,boczkinabok.pl,brzeszcze.pl,caso-germany.pl,ceneo.pl,cukierniabezowa.pl,devdesign.pl,domkorkowy.com,e-marcom.pl,e.ziebice.pl,fury-zone.com,genelab.pl,grajewo.net.pl,intibs.pl,ironsky.pl,komputerytriton.pl,kuradomowa.net,minecraft.net,mojaholandia.nl,mokrenosy.pl,nuty-zapachowe.pl,oliwowo.pl,otop.org.pl,paralympic.org.pl,passion.pl,piaseckigagala.pl,promodor.pl,rsrh-radom.pl,sanier.pl,softwaresystem.pl,techmlek.com.pl,timberwolf.pl,twojsezam.pl,wdrozenia-magento.pl,wsparciemagento.pl,www.consil.com.pl##html[style*="overflow"]:style(overflow-y: auto !important)
+ airalo.com##+js(set-cookie, smartbanner_exited, 1)
+ airalo.com##body > .smartbanner
+ al.to,x-kom.pl##+js(set-local-storage-item, hide-mobile-app-alert, true)
+@@ -96,7 +96,6 @@ muzykazreklam.pl##+js(ra, value|title, .login.box > p > input[value][title]:not(
+ muzykotekaszkolna.pl##.filter-choise:style(background-color: rgb(220,0,0) !important)
+ mycenter.pl##.top_cart:style(position: absolute !important; top: -35px !important)
+ nabea.pl###blog-item a:not(:has(img)):style(text-decoration: underline !important)
+-narcyz.com.pl##div[style^="overflow: hidden;"]:style(overflow: auto !important)
+ nbsklep.pl##+js(set-cookie, mobile_application_installed, false)
+ ofeminin.pl##.quote:style(transform: none !important; rotate: none !important)
+ oferty.dsautomobiles.pl,oferty.peugeot.pl##.row > .formularz:style(position: static !important)

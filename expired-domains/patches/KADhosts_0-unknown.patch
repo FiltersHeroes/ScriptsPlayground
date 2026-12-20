@@ -1,15 +1,15 @@
 diff --git a/sections/hostsplus.txt b/sections/hostsplus.txt
-index 96e0810cd..c6057caf8 100644
+index 96e0810cd..210a48f0e 100644
 --- a/sections/hostsplus.txt
 +++ b/sections/hostsplus.txt
-@@ -4,43 +4,33 @@
+@@ -4,21 +4,15 @@
  ||aoc.teleaudio.pl^
  ||api.myeforsa.pl^
  ||app2.mackeeperaffiliates.com^
 -||apteline-pl.sbs^
  ||apteline.bemarket.shop^
 -||apteline.deal-pl.shop^
- ||apteline.ecipo.life^
+-||apteline.ecipo.life^
 -||apteline.shop^
  ||biedronka-zamyka-sklepy.24.eu^
  ||biedronkowe-karty.24.eu^
@@ -20,11 +20,11 @@ index 96e0810cd..c6057caf8 100644
 -||bring.bringmelove.icu^
  ||buzz.mobiapp-games.com^
  ||caiiddb.getpixlss.com^
- ||caiiddb.hubstatts.com^
+-||caiiddb.hubstatts.com^
  ||ce.wielkanagroda.com^
  ||ce.wielkaniespodzianka.pl^
  ||ce.winfreetoday.com^
--||chomikuj-new-t1.opx.pl^
+@@ -26,21 +20,15 @@
  ||czas-na-fb.blogspot.com^
  ||daily.boonovel.com^
  ||darmowe-bony.24.eu^
@@ -32,9 +32,9 @@ index 96e0810cd..c6057caf8 100644
 -||day.bringmelove.icu^
  ||dcfeed.datedeskads.com^
  ||dchedhc.getpixlss.com^
- ||dchedhc.hubstatts.com^
--||dcjddha.getpixlss.com^
- ||dcjddha.hubstatts.com^
+-||dchedhc.hubstatts.com^
+ ||dcjddha.getpixlss.com^
+-||dcjddha.hubstatts.com^
  ||dctrk.datedeskads.com^
 -||dotpay.pocztapolska24.pl^
  ||dziennik-info.x9.eu^
@@ -46,7 +46,7 @@ index 96e0810cd..c6057caf8 100644
  ||express.jnews5.com^
  ||f.drops.fortunella-new.com^
  ||facebokznajomi.blogspot.com^
-@@ -83,7 +73,6 @@
+@@ -83,7 +71,6 @@
  ||freeiqtest.blogspot.com^
  ||gazeta-polska.24.eu^
  ||glikotril.fair-2sale.com^
@@ -54,7 +54,7 @@ index 96e0810cd..c6057caf8 100644
  ||gw.firesub.pl^
  ||hp.myway.com^
  ||info-polska.24.eu^
-@@ -98,7 +87,6 @@
+@@ -98,7 +85,6 @@
  ||informje8.is-best.net^
  ||informje9.is-great.net^
  ||install.protected.net^
@@ -62,7 +62,7 @@ index 96e0810cd..c6057caf8 100644
  ||join.trade.com^
  ||karty-biedronkowe.24.eu^
  ||kasia-czat.24.eu^
-@@ -119,12 +107,8 @@
+@@ -119,12 +105,8 @@
  ||lp699.streamseek.net^
  ||lp761.streamseek.net^
  ||lp832.streamseek.net^
@@ -75,7 +75,7 @@ index 96e0810cd..c6057caf8 100644
  ||miasto-wiadomosci-24h.x9.eu^
  ||microcam.ushoppyworld.com^
  ||minutainfo.numpet.com^
-@@ -140,48 +124,39 @@
+@@ -140,48 +122,39 @@
  ||offer.shirem.com^
  ||paiementhome-pl-5b4f060c.rpm-technik.at^
  ||pakiety-lte-5gb.blogspot.com^
@@ -124,7 +124,7 @@ index 96e0810cd..c6057caf8 100644
  ||pl8.landofm.com^
  ||pl8.landovn.com^
  ||pl8.landurt.com^
-@@ -268,18 +243,14 @@
+@@ -268,18 +241,14 @@
  ||pl46.landofm.com^
  ||pl46.landovn.com^
  ||pl47.landofm.com^
@@ -143,15 +143,15 @@ index 96e0810cd..c6057caf8 100644
  ||quality-products1.blogspot.com^
  ||roksa.sx^
  ||sala-samobojcow-hejter-pobierz.eeu.pl^
-@@ -289,7 +260,6 @@
- ||sds.superdeltas.com^
- ||serve.flipplayer.com^
- ||serwisinformacyjny.x9.eu^
--||sfakty.hukfi.com^
- ||sklep.mariuszmroz.pl^
- ||somi.tiktokclaim.eu^
- ||special-news.myfreesites.net^
-@@ -317,13 +287,11 @@
+@@ -309,7 +278,6 @@
+ ||wiadomosci-web.24.eu^
+ ||witamina.c.pl^
+ ||ww1.e-kino.tv^
+-||ww2.xn--30986-udb.biz^
+ ||ww7.openwrt.com^
+ ||wybielaniezebow.c.pl^
+ ||wydarzenia24.x9.eu^
+@@ -317,13 +285,11 @@
  ||wydarzenia-naszemiasto24.x9.eu^
  ||wydarzenia-naszemiasto-24.x9.eu^
  ||wydarzenia-naszemiasto.x9.eu^
