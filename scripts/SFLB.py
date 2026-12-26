@@ -34,6 +34,7 @@ import gettext
 import shutil
 from tempfile import NamedTemporaryFile
 import requests
+from requests.adapters import HTTPAdapter, Retry
 import git
 from natsort import natsorted
 from natsort import ns
@@ -173,6 +174,15 @@ def doItAgainIfNeed(pathToFinalLists):
 
 def main(pathToFinalLists, forced, saveChangedFN):
     _ = getTranslations()
+
+    # Configure session
+    session = requests.Session()
+    retries = Retry(total=5,
+                backoff_factor=0.2,
+                status_forcelist=[500, 502, 503, 504])
+    adapter = HTTPAdapter(max_retries=retries)
+    session.mount('http://', adapter)
+    session.mount('https://', adapter)
 
     # Go to the directory where the local git repository is located
     git_repo = getGitRepo(pathToFinalLists)
@@ -348,8 +358,8 @@ def main(pathToFinalLists, forced, saveChangedFN):
                                     try:
                                         print(_("Downloading file from: {URL} ...").format(
                                             URL=external))
-                                        external_response = requests.get(
-                                            external, allow_redirects=True, timeout=10)
+                                        external_response = session.get(
+                                            external, allow_redirects=True, timeout=30)
                                         external_response.raise_for_status()
                                         external_temp.write(
                                             external_response.text)
@@ -371,8 +381,8 @@ def main(pathToFinalLists, forced, saveChangedFN):
                                     try:
                                         print(_("Downloading file from: {URL} ...").format(
                                             URL=external2))
-                                        external_response = requests.get(
-                                            external2, allow_redirects=True, timeout=10)
+                                        external_response = session.get(
+                                            external2, allow_redirects=True, timeout=30)
                                         external_response.raise_for_status()
                                         external_temp2.write(
                                             external_response.text)
