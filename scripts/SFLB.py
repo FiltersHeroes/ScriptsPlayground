@@ -350,6 +350,7 @@ def main(pathToFinalLists, forced, saveChangedFN):
                                             URL=external))
                                         external_response = requests.get(
                                             external, allow_redirects=True, timeout=10)
+                                        external_response.raise_for_status()
                                         external_temp.write(
                                             external_response.text)
                                     except requests.exceptions.RequestException as ex:
@@ -372,6 +373,7 @@ def main(pathToFinalLists, forced, saveChangedFN):
                                             URL=external2))
                                         external_response = requests.get(
                                             external2, allow_redirects=True, timeout=10)
+                                        external_response.raise_for_status()
                                         external_temp2.write(
                                             external_response.text)
                                     except requests.exceptions.RequestException as ex:
