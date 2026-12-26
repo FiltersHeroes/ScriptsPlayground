@@ -18,7 +18,7 @@ jobs:
         include:
           - dfile: "SFLB"
             imname: "sflb"
-            version: "3.0.17"
+            version: "3.0.18"
           - dfile: "ED"
             imname: "expired_domains"
             version: "1"
@@ -78,10 +78,10 @@ jobs:
         include:
           - dfile: "KAD"
             imname: "kad"
-            version: "3.0.17"
+            version: "3.0.18"
           - dfile: "RTM"
             imname: "rtm"
-            version: "3.0.17"
+            version: "3.0.18"
     needs: docker_sflb_ed
     steps:
       - name: Check out the repo

@@ -44,7 +44,7 @@ except ImportError:
     FOP = None
 
 # Version number
-SCRIPT_VERSION = "3.0.17"
+SCRIPT_VERSION = "3.0.18"
 
 # Parse arguments
 parser = argparse.ArgumentParser()
