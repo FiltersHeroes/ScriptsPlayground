@@ -1,8 +1,8 @@
 diff --git a/PPB/inne.txt b/PPB/inne.txt
-index 76f4bc53d..d79baebd9 100644
+index 639760e5f..0316db82d 100644
 --- a/PPB/inne.txt
 +++ b/PPB/inne.txt
-@@ -595,7 +595,6 @@ lidia.pl##.ceneo
+@@ -597,7 +597,6 @@ lidia.pl##.ceneo
  lidia.pl,porcja.eu###allecomments
  lifemanagerka.pl##.posts-pagination
  lightingcenter.pl,spawaj.eu##.kac-sm-gmb
@@ -10,7 +10,7 @@ index 76f4bc53d..d79baebd9 100644
  linkedin.com###sdui-google-one-tap-consent-wrapper
  linkedin.com##.cta-modal:has(a[href^="ms-windows-store://"])
  linuxporady.pl,pskrk.com##.crestaPostsBox
-@@ -879,7 +878,7 @@ pswbp.pl###accessibility-links
+@@ -881,7 +880,7 @@ pswbp.pl###accessibility-links
  psy-pies.com,swiatkwiatow.pl###wyskakujaca
  ptakoutlet.pl###kp, .pasek-right
  pultusk24.pl##form[action^="https://poll.pollcode.com/"]
@@ -19,7 +19,7 @@ index 76f4bc53d..d79baebd9 100644
  pushsec.pl##div#_rzf_root
  pyszne.pl##div[data-qa="app-banner"]
  pytamy.pl##.fixFooter
-@@ -979,7 +978,6 @@ solidclub.pl##.ssb-btns-right
+@@ -981,7 +980,6 @@ solidclub.pl##.ssb-btns-right
  solidnedrzwi.pl##footer > .float
  solidnedrzwiokna.pl###tab_slide
  solidpak.pl###show-cart
@@ -27,24 +27,11 @@ index 76f4bc53d..d79baebd9 100644
  spartoo.pl##div.btn_feedback:nth-of-type(1)
  spartoo.pl##div.btn_feedback:nth-of-type(2)
  speedtest.pl##.download-android-top
-diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
-index 80338066c..017139c6a 100644
---- a/PPB/newslettery_nie_popupy.txt
-+++ b/PPB/newslettery_nie_popupy.txt
-@@ -362,7 +362,7 @@ ctek-ladowarki.pl###bestnewsletterbg
- ctpartners.pl##.ftresc2
- cudmoda.pl##.ps-emailsubscription-block > :nth-child(-n+2)
- cukieteria.pl###salesmanago-newsletter
--cumulus.pl,github.blog,lan.sklep.pl,um.jaslo.pl##.Newsletter
-+cumulus.pl,github.blog,um.jaslo.pl##.Newsletter
- cyberdefence24.pl,defence24.pl,energetyka24.com,infosecurity24.pl,space24.pl##.header-bottom-newsletter
- cybsecurity.org,duzekubki.pl###mc4wp_form_widget-2
- cybsecurity.org,itcontent.eu##[id^="mc4wp-form"].mc4wp-form
 diff --git a/PPB/popupy.txt b/PPB/popupy.txt
-index e18a0610a..f7e0f5cae 100644
+index 63a2085f8..a95875996 100644
 --- a/PPB/popupy.txt
 +++ b/PPB/popupy.txt
-@@ -728,7 +728,6 @@ refurbed.pl##.fixed[x-data*="NewsletterPopup"]
+@@ -733,7 +733,6 @@ refurbed.pl##.fixed[x-data*="NewsletterPopup"]
  republikasmaku.net##.ets_pr_display_popup
  residenza.cz##.modal--newsletter
  retailnet.pl,rp.pl##tqwidget
@@ -77,7 +64,7 @@ index aaa0fa76b..a9a595ec7 100644
  farmacja.net##:matches-media(not (prefers-color-scheme: dark)) :root, body, div:style(scrollbar-color: #8B8B8B #FCFCFC !important; scrollbar-width: auto !important)
  start.me##:matches-media((prefers-color-scheme: dark)) .widget-page__main:style(scrollbar-color: #9F9F9F #2C2C2C !important; scrollbar-width: auto !important)
 diff --git a/PPB/uBO_AG/inne_suplement.txt b/PPB/uBO_AG/inne_suplement.txt
-index 9f39837c3..b7692cb17 100644
+index 2530a0d42..dae319721 100644
 --- a/PPB/uBO_AG/inne_suplement.txt
 +++ b/PPB/uBO_AG/inne_suplement.txt
 @@ -5,8 +5,8 @@
@@ -92,31 +79,23 @@ index 9f39837c3..b7692cb17 100644
  airalo.com##body > .smartbanner
  al.to,x-kom.pl##+js(set-local-storage-item, hide-mobile-app-alert, true)
 diff --git a/PPB/uBO_AG/popupy_suplement.txt b/PPB/uBO_AG/popupy_suplement.txt
-index cde177b0f..d726683aa 100644
+index 13fced8b8..8d6d8f475 100644
 --- a/PPB/uBO_AG/popupy_suplement.txt
 +++ b/PPB/uBO_AG/popupy_suplement.txt
-@@ -143,8 +143,6 @@ produktyzyskajzdrowie.pl##:root.pum-open.pum-open-overlay, :root.pum-open.pum-op
+@@ -139,8 +139,6 @@ produktyzyskajzdrowie.pl##:root.pum-open.pum-open-overlay, :root.pum-open.pum-op
  rolety24.net###r24np-root, .r24np-root
  rolety24.net##+js(set-cookie, r24_np_seen, 1)
  rowery-elektryczne.pl###popup, #popup-overlay
 -samochod.porowneo.pl###modalContainer
 -samochod.porowneo.pl##.noScroll:style(position: static !important)
  sanbetdevelopment.pl##.breakdance-popup-open
- shopcademy.pl##.kadence-conversion, .kadence-conversion-overlay
  sleepandglow.pl##+js(set-constant, mailing-hide, true)
+ sleepandglow.pl##+js(set-constant, mailing_second-hide, true)
 diff --git a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-index c807a4314..9f62dc5ac 100644
+index c807a4314..9ea855158 100644
 --- a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
 +++ b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
-@@ -26,7 +26,6 @@ agrodane.pl##.socialblok-social-whatsapp
- agrofakt.pl##.agroreporter
- agrolsklep.pl,extracentrumogrodnicze.pl,gerelis.pl,montaz-anten.tv,opony4traktor.pl,turio.com.pl,zamow-kontener.pl##.call-now-button
- agromarek.pl,baronphotography.eu,cukierniabezowa.pl,topsolutions.pl###popup_contact
--agromat.com.pl###callBack
- ahe.lodz.pl###chat-invite
- airgun.pl###popup__toggle
- al.to,x-kom.pl##div[class*="parts__ChatWrapper"]
-@@ -45,7 +44,7 @@ amperlux.pl##.ggu-widget-launcher
+@@ -45,7 +45,7 @@ amperlux.pl##.ggu-widget-launcher
  amracing.pl##.sale-contact-box
  amso.pl##.main-widget
  andrychow.eu,odzyskamyodszkodowanie.pl,pasmasz.pl,wit-mot.pl###wp-live-chat
@@ -125,7 +104,7 @@ index c807a4314..9f62dc5ac 100644
  angloville.pl##.rngst_phone_button, .widget__show
  aniagemma.com,bboptic.com,cocochoco.com.pl,sbys.pl##iframe[aria-label="Wix Chat"]
  anton-paar.com###footer-contact-us
-@@ -64,7 +63,7 @@ artefakt.pl##[data-module="phone_popup"]
+@@ -64,7 +64,7 @@ artefakt.pl##[data-module="phone_popup"]
  arteodevelopment.pl###callback24widgetButton
  atakto.pl###lhc_status_widget_v2
  auchan.pl##.footer-tooltip
@@ -134,7 +113,7 @@ index c807a4314..9f62dc5ac 100644
  autodoc.pl##.js-chat-buttons-container-genesys
  autohero.com##.root___o8kuv
  autokomis-berlin.pl##.ctc_s_2.ctc-analytics
-@@ -76,7 +75,7 @@ axadirect.pl###wirtualnyDoradcaPluginHome, #zadzwonPlugin
+@@ -76,7 +76,7 @@ axadirect.pl###wirtualnyDoradcaPluginHome, #zadzwonPlugin
  badaniaprenatalne.pl##.contact-button-link
  balladine.com##.zendiv1
  bankobranie.blogspot.com##.social > li:nth-child(n+6)
@@ -143,7 +122,7 @@ index c807a4314..9f62dc5ac 100644
  batteryguru.eu###xcmb
  batteryland.com##.tw-chat
  bdi.com.pl###contact_popup
-@@ -132,12 +131,12 @@ cdp.pl###customTrustbadge
+@@ -132,12 +132,12 @@ cdp.pl###customTrustbadge
  ceneo.pl###recent-activity-toast
  centrum-ogrodnicze.online,meblify.pl,megismeble.pl###e3D18r_czater
  centrumpapieru.pl##.sb-chat-btn
@@ -158,15 +137,14 @@ index c807a4314..9f62dc5ac 100644
  clineo.pl###contact_widget
  cmolmed.pl###patient-assistant-widget
  cmp.med.pl##.cmp-fab-launcher
-@@ -290,7 +289,7 @@ gothaer.pl##.callClickBar
- gplshop.pl###snapifyHidden
- grafcraft.pl###wpcs_tab_745
- graff.pl###rocketchat-iframe
--grafiqa.pl,puch-kotlowski.pl,treningkrakow.pl,zamg.klodzko.pl##.side-tab-widget > a[href="kontakt.html"]
-+grafiqa.pl,puch-kotlowski.pl,treningkrakow.pl##.side-tab-widget > a[href="kontakt.html"]
- greencomputers.pl###phoneContactBtn
- groupon.pl,row.hyperx.com##.bcFloat
- grupazero.pl##.contact-btn
+@@ -181,7 +181,6 @@ ditopony.pl###pubble-livechat-iframe
+ diversesystem.com###app > footer ~ .container
+ dlaspania.pl##iframe[id^="mcs_"][src*="chat"]
+ dnipro-m.pl##.chats-list
+-dobrefinanse.co.uk##.form-content-btn
+ dock.eu##.fixed:has(.group\/chat)
+ dock.eu##.fixed[data-welcome][aria-labelledby="assistant-title"] { remove: true }
+ dodomku.pl##.btn-chat-toggle
 @@ -346,7 +345,6 @@ karmi.pl##.scrolled.homecontact
  kawaly.tja.pl,tapeciarnia.pl###div_okienko_shoutbox_schowane
  ketowpraktyce.pl###chatbox
@@ -175,15 +153,6 @@ index c807a4314..9f62dc5ac 100644
  klonowypark.pl###belka_phone2, #belka_mail2, #belka_map2, #belka_form2
  kluczesoft.pl###ks-chat-rootk
  knall.com.pl##.socialTabs-tab--contact.socialTabs-tab
-@@ -370,7 +368,7 @@ kwiatysztuczne.pl##.btn[data-action="add-feedback"]
- kylos.pl###chatstack-container
- ladysi.com.pl##.tm-badger
- lajtmobile.pl##.tlswebcall-init
--lan.sklep.pl,routery.sklep.pl###chatInCloud.chatInCloud
-+routery.sklep.pl###chatInCloud.chatInCloud
- laserdelux.pl##.navbar-fixed-bottom:has(.footer-opinion.action)
- lellek.pl##.lellus
- lenalighting.pl,lodzkie.pl##.jj_sl_custom1
 @@ -381,7 +379,6 @@ libertex.com###sherlockWidget
  lidl.pl##.feedback-flyout__button-box
  lighting.philips.pl##aside[class$="support-contact-details"]

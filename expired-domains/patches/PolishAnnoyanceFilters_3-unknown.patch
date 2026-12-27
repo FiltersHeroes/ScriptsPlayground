@@ -1,15 +1,9 @@
-diff --git a/PPB/uBO_AG/inne_suplement.txt b/PPB/uBO_AG/inne_suplement.txt
-index b7692cb17..09756d831 100644
---- a/PPB/uBO_AG/inne_suplement.txt
-+++ b/PPB/uBO_AG/inne_suplement.txt
-@@ -128,8 +128,8 @@ pytanienasniadanie.tvp.pl##div.bg-aplha.container:first-of-type > .row:style(pad
- radio17.pl##footer.page-footer ~ .sidebar-container:style(position: absolute !important)
- radio17.pl#@#.sidebar-container
- radio17.pl#@#footer.page-footer ~ .sidebar-container
--rj.metropoliaztm.pl,rj.transportgzm.pl##+js(ra, style, table[style] tr span[style*="font"], complete)
--rj.metropoliaztm.pl,rj.transportgzm.pl##table[style]:has(input[placeholder]:not(:placeholder-shown)):style(height: unset !important)
-+rj.transportgzm.pl##+js(ra, style, table[style] tr span[style*="font"], complete)
-+rj.transportgzm.pl##table[style]:has(input[placeholder]:not(:placeholder-shown)):style(height: unset !important)
- roland-gazeta.pl##.skontakt:style(animation: none !important)
- rossmann.pl##+js(set-cookie, isSmartBannerClosed, true)
- rynek-kolejowy.pl##.sledzNasContainer > .zawartoscBox:style(height: auto !important)
+diff --git a/PPB/e_gazety_sieciowe.txt b/PPB/e_gazety_sieciowe.txt
+index d4e15e8bc..8aaedba6f 100644
+--- a/PPB/e_gazety_sieciowe.txt
++++ b/PPB/e_gazety_sieciowe.txt
+@@ -1,4 +1,3 @@
+-||assets.polskaniepodlegla.pl/images/*/reklama_iczytamy.jpg
+ ||dziennikwschodni.pl/media/public/dziennikwschodni.pl/e-wydanie-artykul.png
+ ||niezalezna.pl/images/gp/gp_*.jpg
+ ||niezalezna.pl/images/page/gpcodziennie_*.jpg

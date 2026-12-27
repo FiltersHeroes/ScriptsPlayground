@@ -1,21 +1,12 @@
-diff --git a/PPB/inne.txt b/PPB/inne.txt
-index 9aebe021c..fd5774a5f 100644
---- a/PPB/inne.txt
-+++ b/PPB/inne.txt
-@@ -397,7 +397,6 @@ godanparty.pl##.shipping-info
- godealla.pl###top-offers, .hand
- godstoys.pl##.master-loading-overlay
- gomobi.pl##.blog-head
--goodair.pl###bestsellers_panel
- google.com,google.pl##iframe[src^="https://ogs.google.com/widget/callout?prid="], iframe[src^="https://ogs.google.pl/widget/callout?prid="]
- gorzow24.pl###nasze_serwisy
- gosc.pl##.fixedBottom
-@@ -705,7 +704,7 @@ ntfy.pl###comp-google-merchant
- nutrismed.pl,sklep-muzyczny.com.pl,sklep.wodna-kraina.pl###widget_shop4
- o2.pl##a[data-st-area^="ST-goToO2"], a[data-st-area^="ST-backToO2"]
- o.pl###codemanipulator-tools
--obuwiemedyczne.eu,optimedpro-office.eu,pokrowce.net,x-moto.eu##.sm-gmap
-+optimedpro-office.eu,pokrowce.net,x-moto.eu##.sm-gmap
- oddslivesport.com###task
- odjazdowenaklejki.pl##.sm-panel > div[id^="side"]:nth-of-type(4)
- oees.pl###floating-button-en
+diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
+index db64e44d0..bb39fbe75 100644
+--- a/PPB/newslettery_nie_popupy.txt
++++ b/PPB/newslettery_nie_popupy.txt
+@@ -347,7 +347,6 @@ competitiveskills.com##.sc_contact_bg_color.sc_section_overlay
+ comtrade.pl,topfish.pl##.n56467_container
+ confero.pl##.confero_newsletter_form
+ consumer.huawei.com##.title + .subscribe
+-controlling.info.pl##.newletter
+ conversion.pl##footer .form
+ corona-fishing.pl###glowna-newsletter
+ corsair.com##div[class*="Footer_newsletter-form_"] > :not([class*="Logo"])

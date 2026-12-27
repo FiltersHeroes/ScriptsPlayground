@@ -1,0 +1,255 @@
+diff --git a/PPB/inne.txt b/PPB/inne.txt
+index 865399f48..639760e5f 100644
+--- a/PPB/inne.txt
++++ b/PPB/inne.txt
+@@ -549,7 +549,6 @@ komorkomat.pl##.compare_widget_box, .single-post-inner .animated[href="https://k
+ komorkomat.pl#?#.post-content h3:has-text(> >>)
+ komputery.cieszyn.pl###serwisbok
+ komputronik.pl,kresy.pl,spaceads.pl,spirulina.pl##.avia-post-nav
+-kontigo.com.pl##.match-cosmetics-avatar
+ konto.onet.pl###navright
+ kornik.com.pl###katalog-drzwi
+ korzystneit.pl,shark.sklep.pl,sklep.milicon.eu###cartBox
+diff --git a/PPB/newslettery_nie_popupy.txt b/PPB/newslettery_nie_popupy.txt
+index f52bdae19..db64e44d0 100644
+--- a/PPB/newslettery_nie_popupy.txt
++++ b/PPB/newslettery_nie_popupy.txt
+@@ -830,7 +830,6 @@ konfederacjalewiatan.pl###bazo_form_popup0
+ konstantinkanin.com###mailchimp-top-bar
+ kontakt-simon.com.pl##.newsletter-subscribe__button
+ kontaktowe.pl###nbj
+-kontigo.com.pl##[class*="newsletter-root-"]
+ kormoran-rowy.pl##.site-footer__row--top > .inner-section > .align-right.site-footer__col
+ koszulkomat.eu##div.group:nth-of-type(5)
+ koszulkowo.com##.sec--foot__main__box:nth-of-type(2)
+@@ -1058,7 +1057,6 @@ multiform.pl###mainContact .writeToUs
+ muratorplus.pl##.right > form > button
+ muszakski.com.pl###zr_footer_newsletter
+ muve.pl##.newsl-box
+-muzarp.poznan.pl##.footer .form-inline[id]
+ muzeumslaskie.pl##.c_newsletter
+ muzyczneradio.pl##.newsletter.col-md-3
+ muzykotekaszkolna.pl##.nl-subscribe
+diff --git a/PPB/strzalki.txt b/PPB/strzalki.txt
+index e96215abe..730fe6de0 100644
+--- a/PPB/strzalki.txt
++++ b/PPB/strzalki.txt
+@@ -15,9 +15,9 @@ acer.com##.btn--btt
+ ach-te-internety.pl,applemania.pl###cenote-back-to-top
+ action.pl##.btn-top
+ active.sklep.pl,epicgames.com,grupawsparcia.pl,smaki.pl,wprost.pl##.up-button
+-activefalcon.nazwa.pl,bieganie.pl,jaw.com.pl,market-point.pl,meblem4.pl,ogrodniksklep.pl,schiever.com.pl,vipmajster.pl##.scrollup
++bieganie.pl,jaw.com.pl,market-point.pl,meblem4.pl,ogrodniksklep.pl,schiever.com.pl,vipmajster.pl##.scrollup
+ activefamily.pl##.moto-back-to-top-button_visible
+-ad-al.pl,barszcz.edu.pl,misericordia.media.pl##.hc_scrollup
++ad-al.pl,misericordia.media.pl##.hc_scrollup
+ adata.com###back-2-top.back-2-top-rocket
+ addnature.pl,bikester.pl###iscjs_scroller
+ addons.prestashop.com##.ontop.btn-top.btn
+@@ -46,7 +46,7 @@ airwick.pl###top-btn
+ akardo.pl,mixit.pl##.btn-scroll-up
+ akonet.pl###up-href
+ alberski.artbhp.pl###disclaimer-button
+-albo24.pl,awf.edu.pl,nbportal.pl###go-up
++albo24.pl,nbportal.pl###go-up
+ alchemianatury.pl###the4-backtop
+ aldi.pl##.mod-back-to-top
+ alegloria.pl,secure.e-konsulat.gov.pl##.go-up-button
+@@ -69,7 +69,6 @@ androidayuda.com,desdelinux.net,iphonea2.com,todoandroid.es,ubunlog.com###toplin
+ animalistka.pl,faltusdesign.wordpress.com,faramuszka.pl,rygalo.com##.tothetop
+ anitawu.pl,antykikoneser.pl,lajkifb.pl,likefb.pl###jas-backtop
+ answear.com,bonami.pl,wearmedicine.com##div[class*="ScrollToTop_"]
+-antrax.com.pl###nawTop
+ aparaty-sluchowe.info,invest.przemysl.eu,komputeria.eu###totop
+ apartamenty.nawyspie.eu##.roll
+ apia.pl,bivert.pl,cro-online.pl,icrow.pl,nat.pl,sportowiec.info,ti-ksiaz.iap.pl,unia-sklep.pl##.page-scroll-up
+@@ -131,7 +130,7 @@ beltone-polska.eu,beltone-polska.pl##.cc-FloatingButtonBarContainer-button-scrol
+ benchmark.pl,sgb.pl##.jsScrollToTop
+ benler.pl,dominodach.com,lenovogaming.pl,lento.pl,restaurantguru.com###scroller
+ beskidy.news,hg.eu,intimissimi.com,nawa.gov.pl,powiatslubicki.pl##.js-scroll-top
+-bet.mbp.olsztyn.pl,fastdeal.pl,jestok.eu,okazik.pl,polskiemedia.org,serwistvsat.pl###btn-scrollup
++fastdeal.pl,jestok.eu,okazik.pl,polskiemedia.org,serwistvsat.pl###btn-scrollup
+ bet.pl,citroen.pl,domkulturywkodniu.pl,infocrypto.pl,ipon.pl,zhp.pl###scrolltop
+ betlejempoznanskie.pl##.icon-up-new-box
+ bettingexpert.com,florini.pl##.slideInUp
+@@ -195,12 +194,12 @@ chmielnik.com###na_gore
+ choinka-sztuczna.pl###ico_up
+ choinki.net,sherlocktrafika.pl,wyciagarki.eu###backtop
+ chryzantemki.com##.page-to-top-visible
+-ciechpress.pl,niesamowitapolska.eu,redditch.pl###astroid-backtotop
++ciechpress.pl,niesamowitapolska.eu###astroid-backtotop
+ ckz.pl##.wpv-scroll-to-top
+ claas.roltexkrasnystaw.pl##.top-link
+ cleangang.pl##main button.cursor-pointer[type="button"][class*="36"]:has(> svg[viewBox="0 0 15 15"])
+ clineo.pl###to_up
+-clivio.pl,emecze.pl,mecze24.pl,meczenazywo.pl,pbr-finanse.com.pl###btt
++clivio.pl,emecze.pl,mecze24.pl,meczenazywo.pl###btt
+ cmarnica.pl,zabrzewsercuslaska.pl###zozo-backtotop
+ codetwo.pl###back-to-top-scroller, #show-more-hp-scroller
+ coinforum.pl##.quickScroll-container
+@@ -222,7 +221,7 @@ czarodziejewspomnien.pl,hihome.pl###fount_to_top
+ czescidobmw.pl##.pageToTop
+ czescirolnicze.eu,mechanik-sc.pl,megaglass.com.pl,sklep-lubar.pl,sklep.incorsa.pl##.abs-scroll-top
+ czescizamienne.amica.pl##.sfa-scroll-top
+-czestochowa.pl,encycolorpedia.pl,fama.org.pl,jakzarabiaconline.blogspot.com,podemski.info###top
++czestochowa.pl,encycolorpedia.pl,jakzarabiaconline.blogspot.com,podemski.info###top
+ czystyszop.pl,tekstylier.pl##.ib-scroll-top
+ czytio.pl,jaw.com.pl###scrollTop-btn
+ dachkowalscy.pl,dwutygodniksuwalski.pl,lilio.pl,lumex.pl,www.biedronka.pl,zielonalinia.gov.pl##.arrow-top
+@@ -239,7 +238,7 @@ deezee.pl##.is-scrollToTopContainer
+ dell.com##button.btnbacktotop
+ denso.com##.Pagetop
+ dentalmedicenter.pl,jackvision.pl,mapsolutions.pl###to_the_top
+-deon.pl,muzarp.poznan.pl,tupowstalapolska.pl##.strzalka
++deon.pl,tupowstalapolska.pl##.strzalka
+ depositphotos.com##button[aria-label="Do góry"]
+ deubaxxlshop.pl###scrolltopbutton
+ dhl.com##.c-go-to-top-button
+@@ -254,18 +253,16 @@ dns.pl##footer + button[class=""]
+ dobra-mama.pl###top-to-bottom
+ dobramine.com##.to_top_link
+ dobrzemieszkaj.pl###gallery > .circle
+-docs.github.com,jbc.bj.uj.edu.pl,sbc.org.pl,zakupy.auchan.pl##button[class*="scroll-to-top"]
++docs.github.com,jbc.bj.uj.edu.pl,zakupy.auchan.pl##button[class*="scroll-to-top"]
+ doktormonika.pl###page-gotop.page-gotop
+-domdlaciebie.com.pl##.fix-scroll-top
+ domenergo.com###to-to
+ domoferm.com##.Footer-btnPageTop
+-domondo.pl,electropapa.com,mrowka.com,sklep.poczta-polska.pl,technisat.pl,ungepflanzen.de##.scroll-up-container
+-domowa.pizza##.smoothup
++domondo.pl,electropapa.com,mrowka.com,sklep.poczta-polska.pl,technisat.pl##.scroll-up-container
+ domowe-wypieki.pl,kuchnia-domowa.pl##.sunfw-scrollup
+ domusfari.pl,swiatekspresow.pl###back_up
+ domzagadek.pl###scroll_strz
+ donau-office.eu,pielgrzymka.pl,slaskaprohibicja.pl###edgtf-back-to-top
+-dopek.info,zenbox.pl##.scroll-page
++zenbox.pl##.scroll-page
+ doppelherz.pl##.link--scroll-to-top
+ dopracowani.pl###pulse_to_top
+ doradcasmaku.pl,porta.com.pl##.floating_scroll_top
+@@ -304,12 +301,11 @@ elektrosalon.pl###buttontotop
+ elektrykadlakazdego.pl##.crane-top
+ elipublishing.pl##.e-fas-arrow-alt-circle-up
+ elk.zdz.bialystok.pl###dotop
+-elmas.com.pl##.rise-to-top
+ enel.pl###afario-back-top
+ enetproduction.com##div.vued-custom-scroll_to_top
+ enowiny.pl,mobileworld24.pl##.mnmd-go-top
+ ergolife.com.pl,pib-nio.pl###es-top
+-erhem.pl,inwestinfo.pl,lift.pl,maximedia.pl,prawdziweswieta.pl,scie24.pl,starachowice-net.pl,swis-shop.pl,wdrodze.pl,yellow.place###up
++erhem.pl,inwestinfo.pl,lift.pl,maximedia.pl,prawdziweswieta.pl,scie24.pl,starachowice-net.pl,swis-shop.pl,wdrodze.pl###up
+ erkado.pl##.skip--top
+ erli.pl###root > header ~ button:has(> svg:only-child):has(~ footer)
+ ervegan.com##.top
+@@ -347,7 +343,7 @@ forum.optometria.info.pl,goscinnygaj.pl,pl.horn.eu###ToTop
+ forum.pytamy.online,gotujwstylueko.pl##.move-up
+ forum.shinden.pl##.BRRT_logoSmall
+ forumgdansk.pl,magnoliapark.pl,silesiacitycenter.com.pl##.w-4 > svg
+-fotoplus.pl,knf.gov.pl###up-button
++fotoplus.pl###up-button
+ framire.pl,goodie.pl,radio.pl##button[aria-label="Scroll to top"]
+ fratria.pl##.pageTop
+ frisco.pl##.go-top-button
+@@ -355,9 +351,7 @@ ftt.roto-frank.com##.scroll-container
+ funclub.pl,transfernow.net##button[aria-label="Wróć na górę"]
+ fundacjapestka.pl,gisplay.pl,iform4u.com##.back__top
+ funduszeue.wzp.pl,mixit.pl,plus.pl###scroll-up-btn
+-funer.com.pl###backtotop
+ galeriakatowicka.eu###js-scroll-to
+-gama-sklep.com.pl##.go-to-top-page
+ gandalf.com.pl,in4.pl,mediastar.pl,motobros.pl###goup
+ garneczki.pl,nq.pl##.go-to-up
+ gazeta-fotograficzna.org,gmoto.pl,iberogast.pl,mp.pl###top-link-block
+@@ -399,7 +393,7 @@ gpcodziennie.pl##.col-md-2
+ gralandia.tv##img[src$="/images/arrow.png"]
+ green-fields.pl##.gf-back-to-top
+ greencell.global###js-top
+-gromgroup.pl,silesiasa.pl,singraph.pl,srw.org.pl###scroll-top-btn
++gromgroup.pl,silesiasa.pl,singraph.pl###scroll-top-btn
+ groupon.pl###ls-back-to-top
+ grupa.unimet.pl,kosciolpalmarianski.org###ht-back-top
+ gry-online.pl,muve.pl###return-up
+@@ -412,7 +406,6 @@ handen.pl##.mod_scrolltotop
+ help.allegro.com##div[data-analytics-category="allegro.navigation.scrollTop"]
+ help.allegro.com##div[data-box-name="SCROLL | Scroll to top"]
+ help.allegro.com##div[data-prototype-id="allegro.navigation.scrollTop"]
+-herbapol.krakow.pl###but_st_gora
+ heuristic.pl###backtotop-box
+ hihonor.com##.go-back-top
+ hikoki-narzedzia.pl##.j-scroll_pagetop.footer-pagetop
+@@ -459,7 +452,7 @@ itbridge.pl,profinamiot.pl,puma.com##.back-to-top-button
+ itholding.pl##.progressScroll
+ jackjones.com##.js-back-to-top__button
+ janssen.tv##.move-btn__parent
+-jarock.pl,mentel.com.pl###back-to-top-btn
++jarock.pl###back-to-top-btn
+ jawis.pl,stalko.net.pl,techrol.com,webreklama.pl##.scrollDown
+ jdsports.pl,port-zdrowia.pl##.scroll
+ jmlnet.pl##.pi-scroll-top-arrow
+@@ -492,7 +485,6 @@ komputronik.pl##aside button:has(.i-arrow-circle-up)
+ kongresobywatelski.pl##.top-btn
+ konskowola.info.pl###scrollUpBtn
+ kontakty.info.pl##.top-to
+-kontigo.com.pl##[class*="scrollTop-scrollTopBtn-"]
+ kosmetyczna-hedonistka.blogspot.com##.totop-arrow
+ krainaoszczedzania.pl###finoScroll
+ krakow.pl###footer-scroll-up
+@@ -663,7 +655,6 @@ organichouse.eu,podrogach.pl###ssttbutton
+ ostredyzury.pl,zus.info.pl##.sm-up-container
+ otoagent.pl,targiehandlu.pl##button[aria-label="scroll back to top"]
+ ottobest.pl###xo-scroll2top
+-oursport.pl##.kowal-backtotop__btn
+ ox.pl##.navIcons__scroll
+ p.lodz.pl##.pageUp
+ pacific.org###returnButton
+@@ -802,7 +793,6 @@ sklep.dafi.pl###btn_control_totop
+ sklep.dib.com.pl###scroll-to-top
+ sklep.geers.pl##.j-scroll-top
+ sklep.lemoniade.pl##.btn-up-page
+-sklep.panasonic.pl##.btn-go-top
+ sklepjubilerski.com##app-scroll-to-top
+ sklepyinfo.pl##.direction-top.fixed-action-btn
+ sklum.com##.js-goToTop
+diff --git a/PPB/strzalki_ogolne_sieciowe.txt b/PPB/strzalki_ogolne_sieciowe.txt
+index 003cd5bbf..1b0cd3adc 100644
+--- a/PPB/strzalki_ogolne_sieciowe.txt
++++ b/PPB/strzalki_ogolne_sieciowe.txt
+@@ -2,4 +2,3 @@
+ /wp-content/*/wpfront-scroll-top.$script
+ /wp-content/plugins/dynamic-to-top/js/dynamic.to.top.min.js
+ /wp-content/plugins/scroll-back-to-top/assets/js/scroll-back-to-top.js
+-||back-to-top.appspot.$subdocument
+diff --git a/PPB/strzalki_sieciowe.txt b/PPB/strzalki_sieciowe.txt
+index de4432e6f..3d7e5403b 100644
+--- a/PPB/strzalki_sieciowe.txt
++++ b/PPB/strzalki_sieciowe.txt
+@@ -7,4 +7,3 @@
+ ||loteriainpost.pl/images/up.png
+ ||tapeciarnia.pl/img/do_gory.png
+ ||tomaszek.pl/index_pliki/top.png
+-||turek.net.pl/js/default/scroll_to_top.js
+diff --git a/PPB/uBO_AG/popupy_suplement.txt b/PPB/uBO_AG/popupy_suplement.txt
+index b51438793..13fced8b8 100644
+--- a/PPB/uBO_AG/popupy_suplement.txt
++++ b/PPB/uBO_AG/popupy_suplement.txt
+@@ -68,7 +68,7 @@ kamami.pl##body:style(overflow-y: auto !important;)
+ karo.waw.pl###skNewsletterPopupOverlay, #skNewsletterPopupForm
+ kiep.pl##[style*="opacity: 0.3;"]:style(opacity: 1 !important)
+ kiribaticlub.pl,zielonasowa.pl###ns-popup-box, #mask
+-kontigo.com.pl,macris.com.pl###newsletter-popup
++macris.com.pl###newsletter-popup
+ koty.pl,psy.pl##.ReactModal__Overlay:has(a[href*="/newsletter"])
+ koty.pl,psy.pl##:root[style], body[class*="Modal"]:style(position: static !important; overflow-y: auto !important)
+ krasnal.sklep.pl,nerdstore.pl##+js(set-cookie, posnewsletterpopup, 1)
+diff --git a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
+index 1674f380c..c807a4314 100644
+--- a/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
++++ b/PPB/widgety_kontaktowe_informacji_zwrotnej.txt
+@@ -271,7 +271,6 @@ freeconvert.com###ZohodeskWidgetPlaceholder
+ fsmm.pl##body > .contactform
+ fundacjakibica.pl###contact_rozwin
+ galskor.com###yotpo_testimonials_btn
+-gama-sklep.com.pl##footer > .contact-element
+ gamer-zone.pl##.gz-contact-widget
+ gamerweb.pl##.zoxrel.left.zox-post-soc-list
+ gandalf.com.pl##.fb_dialog_advanced
