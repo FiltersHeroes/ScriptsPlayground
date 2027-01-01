@@ -5,7 +5,7 @@
 # pylint: disable=consider-using-f-string
 """
     GDE - Groups Domains Extractor
-    Copyright (c) 2023 Filters Heroes
+    Copyright (c) 2027 Filters Heroes
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by

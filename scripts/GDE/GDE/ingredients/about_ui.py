@@ -56,7 +56,7 @@ class Ui_AboutDialog(object):
         self.plainTextEdit_2.setStyleSheet(u"QPlainTextEdit {background-color: transparent;}")
         self.plainTextEdit_2.setFrameShape(QFrame.NoFrame)
         self.plainTextEdit_2.setReadOnly(True)
-        self.plainTextEdit_2.setPlainText(u"Copyright (c) 2023 Filters Heroes\n"
+        self.plainTextEdit_2.setPlainText(u"Copyright (c) 2027 Filters Heroes\n"
 "\n"
 "This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or\n"
 "(at your option) any later version.\n"
